@@ -1,0 +1,1992 @@
+[Event "Bab 01A - Gambit atau ambil kembali?"]
+[Site "Halaman 18"]
+[Date "????.??.??"]
+[Round "1.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.d4 exd4 { Pion d Putih telah ditangkap. Sebelum merebutnya
+kembali, perhatikan dua hal. Kuda f3 sudah membidik d4 dan gajah f1 punya
+jalan bebas ke c4. Mana yang lebih berharga sekarang, satu pion atau satu
+langkah pengembangan? } 4.Nxd4 Nf6 { Dengan Nxd4, Putih memulihkan jumlah
+pion. Hitam bisa mengusik e4 lewat kuda f6. Nc3 menjawab ancaman sambil
+menempatkan kuda kedua di pusat. } 5.Nc3 Bb4 6.Nxc6 bxc6 7.Bd3 { Gajah b4
+mengikat kuda c3 terhadap raja. Pertukaran di c6 memberi Hitam pion rangkap,
+tetapi pion c6 yang baru membantu menyiapkan ...d5. Bd3 kini memberi e4
+penjaga tambahan. } *
+
+[Event "Bab 01B - Gambit atau ambil kembali?"]
+[Site "Halaman 19"]
+[Date "????.??.??"]
+[Round "1.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.d4 exd4 { Pion d Putih telah ditangkap. Sebelum merebutnya
+kembali, perhatikan dua hal. Kuda f3 sudah membidik d4 dan gajah f1 punya
+jalan bebas ke c4. Mana yang lebih berharga sekarang, satu pion atau satu
+langkah pengembangan? } 4.Bc4 Bc5 { Bc4 menyasar f7 sebelum pion kembali.
+Hitam membalas dengan menjaga d4 dari c5. Pion c dapat menyerang d4 tanpa
+menggeser kuda yang sudah aktif. } 5.c3 Nf6 6.cxd4 Bb4+ 7.Bd2 { Saat pion
+putih tiba di d4, gajah c5 diserang. Mundur dengan skak ke b4 membuat Putih
+harus merespons. Bd2 mengembangkan perwira sambil menawarkan pertukaran gajah.
+} *
+
+[Event "Bab 01C - Gambit atau ambil kembali?"]
+[Site "Halaman 20"]
+[Date "????.??.??"]
+[Round "1.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.d4 exd4 { Pion d Putih telah ditangkap. Sebelum merebutnya
+kembali, perhatikan dua hal. Kuda f3 sudah membidik d4 dan gajah f1 punya
+jalan bebas ke c4. Mana yang lebih berharga sekarang, satu pion atau satu
+langkah pengembangan? } 4.c3 dxc3 { Pion d4 mengambil korban kedua. Kuda b1
+kemudian bisa merebut di c3 dalam satu gerak. Periksa jumlah pion sebelum
+menilai keindahan barisan kuda. } 5.Nxc3 Bb4 6.Bc4 d6 7.O-O { Pin dari b4
+mengurangi kebebasan kuda c3. Rokade melepaskan ikatan terhadap raja dan
+mengaktifkan benteng. Bila Putih membuang waktu berburu pion sayap, keunggulan
+perkembangannya dapat menguap. } *
+
+[Event "Bab 02A - Scotch Gambit"]
+[Site "Halaman 23"]
+[Date "????.??.??"]
+[Round "2.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Bc4 { Gajah putih mencapai c4 ketika Hitam masih
+memegang pion ekstra. Tanyakan apa yang berubah jika Hitam menjaga d4 dengan
+gajah, menyerang e4 dengan kuda, atau segera mengembalikan pion lewat dorongan
+pusat. } 4...Bc5 5.c3 { Pion c3 menambah tekanan pada d4. Kuda hitam justru
+datang ke f6 untuk menyerang e4. Kedua pihak berusaha mengembangkan perwira
+dengan ancaman. } 5...Nf6 6.cxd4 Bb4+ 7.Nc3 Nxe4 8.O-O { Nc3 menutup skak,
+tetapi kuda itu terikat. Setelah ...Nxe4, rokade menghilangkan pin dan memberi
+benteng jalur ke e1. Hitung juga ...Bxc3 sebelum Putih mencoba merebut kembali
+pion. } *
+
+[Event "Bab 02B - Scotch Gambit"]
+[Site "Halaman 24"]
+[Date "????.??.??"]
+[Round "2.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Bc4 { Gajah putih mencapai c4 ketika Hitam masih
+memegang pion ekstra. Tanyakan apa yang berubah jika Hitam menjaga d4 dengan
+gajah, menyerang e4 dengan kuda, atau segera mengembalikan pion lewat dorongan
+pusat. } 4...Nf6 5.e5 { Kuda f6 terancam. Sebelum memindahkannya, Hitam punya
+...d5 yang mengenai gajah c4. Inilah cara sebuah serangan balik mengubah
+urutan langkah. } 5...d5 6.Bb5 Ne4 7.Nxd4 Bd7 { Gajah mundur ke b5 dan
+mengikat kuda c6. Kuda dari f6 mendapat pos di e4. Setelah pion d4 jatuh,
+...Bd7 memutus ikatan terhadap raja dan membantu pengembangan sayap menteri. }
+*
+
+[Event "Bab 02C - Scotch Gambit"]
+[Site "Halaman 25"]
+[Date "????.??.??"]
+[Round "2.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Bc4 { Gajah putih mencapai c4 ketika Hitam masih
+memegang pion ekstra. Tanyakan apa yang berubah jika Hitam menjaga d4 dengan
+gajah, menyerang e4 dengan kuda, atau segera mengembalikan pion lewat dorongan
+pusat. } 4...d5 5.exd5 { Pion e4 berpindah ke d5 sehingga lajur e terbuka.
+Sebelum memainkan langkah pengembangan biasa, Hitam dapat memakai jalur ini
+untuk memaksa gajah kembali ke e2. } 5...Qe7+ 6.Be2 Ne5 7.Nxd4 Nf6 8.O-O {
+Kuda c6 menuju e5 dan kuda putih mengambil d4. Putih membawa rajanya keluar
+dari lajur menteri hitam. Sekarang periksa apakah menteri di e7 justru
+menyulitkan gajah f8 untuk keluar. } *
+
+[Event "Bab 03A - Italia dan tiga tempo"]
+[Site "Halaman 28"]
+[Date "????.??.??"]
+[Round "3.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 { Kedua gajah mengarah ke titik dekat raja lawan.
+Putih dapat menyiapkan d4 dengan pion c, menahan pusat dengan d3, atau menarik
+gajah lawan dari c5 memakai pion b. Pilih dulu bentuk pusat yang kamu
+inginkan. } 4.c3 Nf6 { Rencana c3 dan d4 membangun dua pion berdampingan.
+Kelemahannya, c3 untuk sementara tidak tersedia bagi kuda b1 dan e4 berada di
+bawah tekanan. } 5.d4 exd4 6.cxd4 Bb4+ 7.Bd2 Bxd2+ 8.Nbxd2 { Gajah hitam
+menggunakan skak sebelum ditukar. Kuda b1 masuk lewat d2 untuk menopang e4.
+Hitam sekarang dapat menguji pusat dengan ...d5 selagi raja putih masih di e1.
+} *
+
+[Event "Bab 03B - Italia dan tiga tempo"]
+[Site "Halaman 29"]
+[Date "????.??.??"]
+[Round "3.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 { Kedua gajah mengarah ke titik dekat raja lawan.
+Putih dapat menyiapkan d4 dengan pion c, menahan pusat dengan d3, atau menarik
+gajah lawan dari c5 memakai pion b. Pilih dulu bentuk pusat yang kamu
+inginkan. } 4.d3 Nf6 { Pion d3 menjaga e4 tanpa perlu menaruh kuda di c3.
+Putih mendapat waktu untuk rokade. Hitam bisa membuat susunan serupa sambil
+mengembangkan kuda g8. } 5.O-O d6 6.c3 O-O 7.Re1 a6 { Re1 menambah penopang
+e4. Perhatikan ...a6 memberi gajah c5 jalan pulang ke a7 jika pion b maju.
+Sebelum d4, hitung kemungkinan pertukaran di d4 dan nasib e4 setelah pion d
+pergi. } *
+
+[Event "Bab 03C - Italia dan tiga tempo"]
+[Site "Halaman 30"]
+[Date "????.??.??"]
+[Round "3.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 { Kedua gajah mengarah ke titik dekat raja lawan.
+Putih dapat menyiapkan d4 dengan pion c, menahan pusat dengan d3, atau menarik
+gajah lawan dari c5 memakai pion b. Pilih dulu bentuk pusat yang kamu
+inginkan. } 4.b4 Bxb4 { Dengan menerima gambit, gajah berada tepat di petak
+yang akan diserang pion c. Putih dapat mengubah langkah persiapan biasa
+menjadi langkah yang memaksa respons. } 5.c3 Ba5 6.d4 exd4 7.O-O d3 { Hitam
+mendorong pion sampai d3, sehingga kuda b1 belum bisa berkembang sambil
+mengambilnya di c3. Putih dapat menguji b7 dan f7 melalui Qb3. Ikuti akibatnya
+di partai Anderssen. } *
+
+[Event "Bab 04A - Dua Kuda"]
+[Site "Halaman 33"]
+[Date "????.??.??"]
+[Round "4.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 { Hitam menyerang e4 dan membiarkan gajah f8 di
+rumah. Kuda f3 bisa pergi ke g5. Sebelum ikut menyerbu, bayangkan apa yang
+terjadi pada diagonal gajah c4 bila Hitam mendorong pion d dua petak. } 4.Ng5
+d5 { Gajah c4 dan kuda g5 sama-sama menuju f7. Pion d5 memotong diagonal itu.
+Begitu Putih mengambilnya, kuda c6 menyerang gajah dari tepi papan. } 5.exd5
+Na5 6.Bb5+ c6 7.dxc6 bxc6 8.Be2 { Bb5+ memaksa Hitam memberi jawaban. Setelah
+...c6 dan dua tangkapan, pion baru di c6 mengusir gajah lagi. Putih unggul
+pion, tetapi kuda g5 masih bisa diserang dengan ...h6. } *
+
+[Event "Bab 04B - Dua Kuda"]
+[Site "Halaman 34"]
+[Date "????.??.??"]
+[Round "4.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 { Hitam menyerang e4 dan membiarkan gajah f8 di
+rumah. Kuda f3 bisa pergi ke g5. Sebelum ikut menyerbu, bayangkan apa yang
+terjadi pada diagonal gajah c4 bila Hitam mendorong pion d dua petak. } 4.d4
+exd4 { Pion d4 menawarkan pembukaan pusat. Setelah ...exd4, susunannya identik
+dengan Scotch Gambit yang dijawab ...Nf6. Rencana e5 tetap berlaku meski
+urutan berubah. } 5.e5 d5 6.Bb5 Ne4 7.Nxd4 { Serangan kedua pihak bertemu di
+d5 dan e4. Kuda putih kembali ke d4 setelah gajah memberi tekanan di b5.
+Bandingkan letak semua buah dengan cabang B bab 2 tentang Scotch Gambit, tepat
+sebelum ...Bd7. } *
+
+[Event "Bab 04C - Dua Kuda"]
+[Site "Halaman 35"]
+[Date "????.??.??"]
+[Round "4.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 { Hitam menyerang e4 dan membiarkan gajah f8 di
+rumah. Kuda f3 bisa pergi ke g5. Sebelum ikut menyerbu, bayangkan apa yang
+terjadi pada diagonal gajah c4 bila Hitam mendorong pion d dua petak. } 4.d3
+Bc5 { Putih menjaga e4 dan menunda serangan. ...Bc5 membawa permainan kembali
+ke susunan Italia, sehingga pengetahuan tentang c3 dan d4 bisa dipakai lagi. }
+5.O-O d6 6.c3 a6 7.Bb3 O-O { Gajah mundur sebelum diganggu oleh ...b5. Dari b3
+ia tetap memandang f7. Hitam memiliki waktu untuk rokade, sehingga Putih perlu
+menilai ulang setiap gagasan pengorbanan di f7. } *
+
+[Event "Bab 05A - Ruy Lopez"]
+[Site "Halaman 38"]
+[Date "????.??.??"]
+[Round "5.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bb5 { Gajah b5 menekan penjaga e5. Uji godaan untuk
+menukar gajah dan mengambil pion itu. Jika menteri hitam bisa menyerang kuda
+sambil menyerang sasaran kedua, pion gratis tadi mungkin hanya pinjaman. }
+3...a6 4.Ba4 { ...a6 meminta gajah mengambil keputusan. Mundur ke a4
+mempertahankan diagonal menuju c6. Kuda hitam menyerang e4 sebelum Putih
+sempat menambahkan penjaga. } 4...Nf6 5.O-O Be7 6.Re1 b5 7.Bb3 d6 { Re1
+membuat e4 lebih aman. Hitam mengusir gajah dengan ...b5, tetapi dari b3 gajah
+justru mengincar f7. Cermati cara c3 menyiapkan d4 sekaligus memberi gajah
+petak c2. } *
+
+[Event "Bab 05B - Ruy Lopez"]
+[Site "Halaman 39"]
+[Date "????.??.??"]
+[Round "5.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bb5 { Gajah b5 menekan penjaga e5. Uji godaan untuk
+menukar gajah dan mengambil pion itu. Jika menteri hitam bisa menyerang kuda
+sambil menyerang sasaran kedua, pion gratis tadi mungkin hanya pinjaman. }
+3...Nf6 4.O-O { Putih membiarkan e4 diambil demi d4 yang membuka pusat. Saat
+kuda hitam menuju d6, ia menyerang gajah b5 dan memaksa Putih menentukan nasib
+pasangan gajahnya. } 4...Nxe4 5.d4 Nd6 6.Bxc6 dxc6 7.dxe5 Nf5 8.Qxd8+ Kxd8 {
+Pertukaran menteri menarik raja hitam ke d8. Ancaman mat berkurang setelah
+kedua menteri hilang. Nilai pasangan gajah Hitam bersama kualitas struktur
+pion dan ruang yang diberikan pion e5. } *
+
+[Event "Bab 05C - Ruy Lopez"]
+[Site "Halaman 40"]
+[Date "????.??.??"]
+[Round "5.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bb5 { Gajah b5 menekan penjaga e5. Uji godaan untuk
+menukar gajah dan mengambil pion itu. Jika menteri hitam bisa menyerang kuda
+sambil menyerang sasaran kedua, pion gratis tadi mungkin hanya pinjaman. }
+3...a6 4.Bxc6 { Gajah menyerahkan diri demi merangkap pion c. Hitam mengambil
+dengan pion d untuk membuka jalan gajah c8 dan menteri. Jangan langsung
+menganggap pion e5 sudah jatuh. } 4...dxc6 5.O-O f6 6.d4 exd4 7.Nxd4 { Setelah
+rokade, ...f6 mengamankan e5 namun menunda kuda g8 ke f6. Putih segera
+menantang pusat. Periksa lajur d sebelum berpikir tentang keunggulan pion di
+babak akhir. } *
+
+[Event "Bab 06A - Petroff"]
+[Site "Halaman 43"]
+[Date "????.??.??"]
+[Round "6.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nf6 { Alih-alih menjaga e5 secara langsung, Hitam menyerang e4.
+Kesimetrian ini rapuh. Lajur e memuat dua raja dan dapat berubah menjadi jalur
+skak segera setelah pion-pion bertukar. } 3.Nxe5 d6 { Hitam mendorong kuda
+lawan dari e5 hingga ke f3. Setelah itu kuda hitam bisa mengambil e4 tanpa
+membiarkan kuda putih tetap dekat rajanya. } 4.Nf3 Nxe4 5.d4 d5 6.Bd3 Be7
+7.O-O { Kedua pion d menempati pusat. Gajah d3 menekan e4 dan membantu rokade.
+Jika Hitam mempertahankan kudanya dengan ...f5 kelak, periksa juga diagonal
+menuju rajanya. } *
+
+[Event "Bab 06B - Petroff"]
+[Site "Halaman 44"]
+[Date "????.??.??"]
+[Round "6.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nf6 { Alih-alih menjaga e5 secara langsung, Hitam menyerang e4.
+Kesimetrian ini rapuh. Lajur e memuat dua raja dan dapat berubah menjadi jalur
+skak segera setelah pion-pion bertukar. } 3.d4 Nxe4 { Putih menantang e5
+sambil membuka gajah c1. ...Nxe4 memberi Hitam kuda aktif yang segera menjadi
+target gajah d3. ...d5 memberinya perlindungan pion. } 4.Bd3 d5 5.Nxe5 Nd7
+6.O-O { Kuda putih juga mengambil pos di e5. Kuda b8 datang ke d7 untuk
+menantangnya. Rokade mengamankan raja sebelum perhitungan pertukaran beruntun
+di pusat. } *
+
+[Event "Bab 06C - Petroff"]
+[Site "Halaman 45"]
+[Date "????.??.??"]
+[Round "6.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nf6 { Alih-alih menjaga e5 secara langsung, Hitam menyerang e4.
+Kesimetrian ini rapuh. Lajur e memuat dua raja dan dapat berubah menjadi jalur
+skak segera setelah pion-pion bertukar. } 3.Nc3 Nc6 { Putih menjaga e4 dan
+mengundang perkembangan simetris. Setelah ...Nc6, letak semua kuda persis sama
+seperti bila urutannya dimulai dengan pertahanan ...Nc6. } 4.Bb5 Bb4 5.O-O O-O
+6.d3 d6 { Kedua gajah mengganggu kuda di sayap menteri. Sesudah kedua raja
+rokade, tidak ada ikatan mutlak pada kedua kuda itu. Uji perpindahan kuda
+dengan menghitung apa yang terjadi pada pion e. } *
+
+[Event "Bab 07A - Philidor"]
+[Site "Halaman 48"]
+[Date "????.??.??"]
+[Round "7.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 d6 3.d4 { Pion d6 menjaga e5 tetapi menutup diagonal gajah f8
+menuju c5. Setelah Putih memainkan d4, Hitam harus memutuskan apakah akan
+melepaskan pusat, menambah penjaga, atau mengikat kuda f3. } 3...exd4 4.Nxd4 {
+Pertukaran membebaskan e5 dan memberi kuda putih petak d4. Kuda f6 menyerang
+e4, sehingga Nc3 sekaligus mengembangkan dan melindungi. } 4...Nf6 5.Nc3 Be7
+6.Be2 O-O 7.O-O { Gajah e7 berada di belakang pion d6. Hitam dapat menyiapkan
+...Re8 atau ...c5, bergantung pada lokasi kuda putih. Sebelum ...c5, bayangkan
+apakah d5 kemudian dapat dihuni kuda. } *
+
+[Event "Bab 07B - Philidor"]
+[Site "Halaman 49"]
+[Date "????.??.??"]
+[Round "7.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 d6 3.d4 { Pion d6 menjaga e5 tetapi menutup diagonal gajah f8
+menuju c5. Setelah Putih memainkan d4, Hitam harus memutuskan apakah akan
+melepaskan pusat, menambah penjaga, atau mengikat kuda f3. } 3...Nd7 4.Bc4 {
+Kuda d7 menambah penjaga e5, tetapi menghambat gajah c8. Perhatikan huruf g
+pada ...Ngf6. Kedua kuda bisa menuju f6 sehingga asal kuda harus jelas. }
+4...Ngf6 5.Nc3 Be7 6.O-O O-O 7.Re1 { Re1 menambah tekanan tidak langsung pada
+lajur e. Sebagai Hitam, cari waktu untuk ...c6 dan gerakkan kuda d7 bila aman
+agar gajah c8 mendapat jalan. } *
+
+[Event "Bab 07C - Philidor"]
+[Site "Halaman 50"]
+[Date "????.??.??"]
+[Round "7.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 d6 3.d4 { Pion d6 menjaga e5 tetapi menutup diagonal gajah f8
+menuju c5. Setelah Putih memainkan d4, Hitam harus memutuskan apakah akan
+melepaskan pusat, menambah penjaga, atau mengikat kuda f3. } 3...Bg4 4.dxe5 {
+Kuda f3 terikat pada menteri, tetapi pion d4 masih bisa mengambil e5. Hitam
+menukar gajahnya sebelum merebut kembali di e5. Menteri putih kini berkembang
+melalui tangkapan. } 4...Bxf3 5.Qxf3 dxe5 6.Bc4 Nf6 7.Qb3 { Dari b3 menteri
+menekan b7 dan bersama gajah mengarah ke f7. Periksa apakah Hitam punya
+langkah yang menjaga f7 sekaligus mengancam pertukaran menteri. Lihat partai
+Morphy. } *
+
+[Event "Bab 08A - Wina"]
+[Site "Halaman 53"]
+[Date "????.??.??"]
+[Round "8.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nc3 { Kuda c3 mendukung e4 tetapi menutup jalan pion c. Sebagai
+gantinya pion f bebas maju, berbeda dari banyak pembukaan yang menempatkan
+kuda di f3 sejak awal. Tentukan dulu jawaban Hitam terhadap f4. } 2...Nf6 3.f4
+{ Kuda f6 menekan e4. Pion f4 mengusik e5, tetapi Hitam bisa segera membalas
+lewat ...d5. Kedua pihak menukar pion e, menyisakan kuda hitam di pusat. }
+3...d5 4.fxe5 Nxe4 5.Nf3 Be7 6.d4 { Kuda f3 berkembang dan pion d4 menjaga e5.
+Jika kuda c3 mengambil e4, hitung ...dxe4 dan serangan pion itu terhadap kuda
+f3 sebelum memutuskan. } *
+
+[Event "Bab 08B - Wina"]
+[Site "Halaman 54"]
+[Date "????.??.??"]
+[Round "8.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nc3 { Kuda c3 mendukung e4 tetapi menutup jalan pion c. Sebagai
+gantinya pion f bebas maju, berbeda dari banyak pembukaan yang menempatkan
+kuda di f3 sejak awal. Tentukan dulu jawaban Hitam terhadap f4. } 2...Nc6
+3.Bc4 { Kuda c6 melindungi e5. Gajah c4 menambah tekanan ke arah raja. Pion d3
+menjaga pusat agar pion f dapat dipakai untuk mengusik e5. } 3...Bc5 4.d3 d6
+5.f4 Nf6 6.Nf3 { Saat f4 sudah maju, kuda g1 bebas menempati f3. Putih bisa
+rokade pada giliran berikut jika aman. Hitam perlu memperhatikan apakah
+membuka lajur f justru mengaktifkan benteng lawan. } *
+
+[Event "Bab 08C - Wina"]
+[Site "Halaman 55"]
+[Date "????.??.??"]
+[Round "8.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nc3 { Kuda c3 mendukung e4 tetapi menutup jalan pion c. Sebagai
+gantinya pion f bebas maju, berbeda dari banyak pembukaan yang menempatkan
+kuda di f3 sejak awal. Tentukan dulu jawaban Hitam terhadap f4. } 2...Bc5
+3.Nf3 { Hitam memilih diagonal aktif sebelum mengembangkan kuda. Putih tidak
+terikat pada f4. Nf3 memberi tekanan ke e5 dan menyiapkan d4 dengan dukungan
+kuda. } 3...d6 4.d4 exd4 5.Nxd4 Nf6 { Dorongan d4 menyerang gajah c5 sehingga
+pertukaran menjadi wajar. Kuda yang merebut di d4 mengendalikan e6 dan f5.
+Hitam membalas dengan menyasar e4, yang masih dijaga kuda c3. } *
+
+[Event "Bab 09A - Grand Prix Attack"]
+[Site "Halaman 58"]
+[Date "????.??.??"]
+[Round "9.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nc3 Nc6 3.f4 g6 4.Nf3 Bg7 { Kedua pemain punya alasan berbeda untuk
+menyukai diagonal panjang. Gajah g7 hitam mengawasi pusat, sedangkan gajah f1
+putih bisa menekan f7 atau mengganggu kuda c6. Tentukan peran gajah putih
+sebelum menyiapkan f5. } 5.Bb5 Nd4 { Kuda d4 mengancam gajah dan kuda f3.
+Rokade mengizinkan pertukaran dengan tujuan mengeluarkan raja dari pusat. Kuda
+c3 siap mengambil kembali di b5. } 6.O-O Nxb5 7.Nxb5 d5 8.exd5 a6 { Hitam
+menyelipkan ...d5 untuk membuka pusat. Putih mengambil pion sebelum kudanya
+diusir. Perhatikan bahwa kuda b5 masih harus menemukan jalan pulang, sehingga
+serangan sayap belum otomatis siap. } *
+
+[Event "Bab 09B - Grand Prix Attack"]
+[Site "Halaman 59"]
+[Date "????.??.??"]
+[Round "9.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nc3 Nc6 3.f4 g6 4.Nf3 Bg7 { Kedua pemain punya alasan berbeda untuk
+menyukai diagonal panjang. Gajah g7 hitam mengawasi pusat, sedangkan gajah f1
+putih bisa menekan f7 atau mengganggu kuda c6. Tentukan peran gajah putih
+sebelum menyiapkan f5. } 5.Bc4 e6 { Gajah c4 mengarah ke f7. Dengan ...e6,
+Hitam menutup diagonal dan menopang dorongan ...d5. Kuda berkembang ke e7 agar
+diagonal gajah g7 tetap terbuka. } 6.O-O Nge7 7.d3 O-O 8.Qe1 d5 { Menteri
+putih berniat menuju h4. ...d5 menyerang gajah c4 dan pion e4 sekaligus,
+sehingga Putih perlu memeriksa exd5 sebelum melanjutkan perjalanan menteri. }
+*
+
+[Event "Bab 09C - Grand Prix Attack"]
+[Site "Halaman 60"]
+[Date "????.??.??"]
+[Round "9.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nc3 Nc6 3.f4 g6 4.Nf3 Bg7 { Kedua pemain punya alasan berbeda untuk
+menyukai diagonal panjang. Gajah g7 hitam mengawasi pusat, sedangkan gajah f1
+putih bisa menekan f7 atau mengganggu kuda c6. Tentukan peran gajah putih
+sebelum menyiapkan f5. } 5.d3 d6 { Pion d3 menjaga e4. Dengan g3, Putih
+memilih gajah di diagonal panjang sendiri. Biayanya adalah satu tempo ekstra
+sebelum rokade dan berkurangnya tekanan langsung pada f7. } 6.g3 e6 7.Bg2 Nge7
+8.O-O O-O { Gajah g2 masih terhalang kuda f3 dan pion e4. Nilai gajah itu
+dapat berubah jika kuda pindah dan pusat terbuka. Hitam bisa menyiapkan ...Rb8
+dan ...b5 di sayap lain. } *
+
+[Event "Bab 10A - Prancis dan rantai pion"]
+[Site "Halaman 63"]
+[Date "????.??.??"]
+[Round "10.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e6 2.d4 d5 { Pion d5 menyerang e4 dan mendapat dukungan e6. Amati gajah
+c8 yang terkurung. Putih bisa mempertahankan ketegangan, mendorong e5 untuk
+merebut ruang, atau menukar sehingga karakter posisi berubah total. } 3.Nc3
+Bb4 { Kuda c3 menjaga e4, tetapi gajah b4 mengikatnya. Dengan e5, Putih
+menghilangkan ketergantungan pada pembela itu dan menambah ruang di sayap
+raja. } 4.e5 c5 5.a3 Bxc3+ 6.bxc3 Ne7 { Pion c3 yang baru menjaga d4.
+Sebaliknya, pion c2 belum bisa maju sebelum c3 kosong dan dapat menjadi
+target. Putih bisa menguji g7 dengan Qg4 sebelum Hitam rokade. } *
+
+[Event "Bab 10B - Prancis dan rantai pion"]
+[Site "Halaman 64"]
+[Date "????.??.??"]
+[Round "10.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e6 2.d4 d5 { Pion d5 menyerang e4 dan mendapat dukungan e6. Amati gajah
+c8 yang terkurung. Putih bisa mempertahankan ketegangan, mendorong e5 untuk
+merebut ruang, atau menukar sehingga karakter posisi berubah total. } 3.e5 c5
+{ Kunci pion e5 adalah dukungan dari d4. Hitam menyerang sumber kekuatannya
+dengan pion c. Jika pion d4 mengambil c5, penjagaan e5 ikut berubah. } 4.c3
+Nc6 5.Nf3 Qb6 6.a3 { ...Qb6 menambah tekanan pada d4 dan b2. Pion a3 memberi
+pilihan b4 untuk menantang c5. Hitung posisi setelah ...cxd4 cxd4 sebelum
+memindahkan kuda f3 dari tugasnya. } *
+
+[Event "Bab 10C - Prancis dan rantai pion"]
+[Site "Halaman 65"]
+[Date "????.??.??"]
+[Round "10.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e6 2.d4 d5 { Pion d5 menyerang e4 dan mendapat dukungan e6. Amati gajah
+c8 yang terkurung. Putih bisa mempertahankan ketegangan, mendorong e5 untuk
+merebut ruang, atau menukar sehingga karakter posisi berubah total. } 3.exd5
+exd5 { Pertukaran membuka diagonal gajah c8 dan menghilangkan kelemahan
+pengembangan Hitam yang khas. Sebagai gantinya, Putih mendapat struktur yang
+mudah dibaca. } 4.Bd3 Nf6 5.Nf3 Bd6 6.O-O O-O { Dua gajah di d3 dan d6
+memandang titik dekat raja. Jika Putih memilih c4 untuk memecah simetri,
+...dxc4 bisa meninggalkan pion d4 terisolasi setelah Bxc4. Apakah aktivitas
+perwira sepadan? } *
+
+[Event "Bab 11A - Caro-Kann"]
+[Site "Halaman 68"]
+[Date "????.??.??"]
+[Round "11.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c6 2.d4 d5 { Posisi ini menyerupai Prancis. Pion c6 menopang d5 dan masih
+membuka jalan bagi gajah c8. Kekurangannya, kuda b8 belum dapat menggunakan
+c6. Bandingkan tiga cara Putih memanfaatkan waktu tersebut. } 3.exd5 cxd5 {
+Pertukaran memberi Hitam pion d5 yang berasal dari lajur c. Putih memakai Bd3
+untuk mengawasi f5, petak alami bagi gajah terang Hitam. } 4.Bd3 Nc6 5.c3 Nf6
+6.Bf4 Bg4 7.Qb3 { Begitu gajah c8 menuju g4, b7 kehilangan penjaganya. Qb3
+menguji apakah Hitam bersedia mengikat menteri pada pertahanan. Periksa ...Qc8
+dan ...Qd7 sebelum tergoda mengambil b7. } *
+
+[Event "Bab 11B - Caro-Kann"]
+[Site "Halaman 69"]
+[Date "????.??.??"]
+[Round "11.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c6 2.d4 d5 { Posisi ini menyerupai Prancis. Pion c6 menopang d5 dan masih
+membuka jalan bagi gajah c8. Kekurangannya, kuda b8 belum dapat menggunakan
+c6. Bandingkan tiga cara Putih memanfaatkan waktu tersebut. } 3.e5 Bf5 { Gajah
+keluar sebelum ...e6. Itu keuntungan nyata dibanding banyak posisi Prancis. Di
+sisi lain, pion c perlu bergerak dua kali agar dapat menekan d4. } 4.Nf3 e6
+5.Be2 c5 6.O-O Nc6 { Dengan ...c5, posisi menghadirkan pola lama dalam pakaian
+baru. Hitung penjaga d4 setelah ...Nc6. Gajah f5 yang aktif juga bisa menjadi
+sasaran serangan kuda lewat h4. } *
+
+[Event "Bab 11C - Caro-Kann"]
+[Site "Halaman 70"]
+[Date "????.??.??"]
+[Round "11.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c6 2.d4 d5 { Posisi ini menyerupai Prancis. Pion c6 menopang d5 dan masih
+membuka jalan bagi gajah c8. Kekurangannya, kuda b8 belum dapat menggunakan
+c6. Bandingkan tiga cara Putih memanfaatkan waktu tersebut. } 3.Nc3 dxe4 {
+Hitam menukar pion pusat agar gajah bisa keluar sambil menyerang kuda e4. Kuda
+mundur ke g3 dengan tempo karena sekaligus menyerang gajah f5. } 4.Nxe4 Bf5
+5.Ng3 Bg6 6.h4 h6 { Pion h4 menyiapkan h5. ...h6 menyediakan h7 untuk gajah
+bila diusir. Perhatikan biaya dorongan pion sayap itu jika salah satu pihak
+masih ingin rokade pendek. } *
+
+[Event "Bab 12A - Skandinavia"]
+[Site "Halaman 73"]
+[Date "????.??.??"]
+[Round "12.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 d5 2.exd5 { Pion putih telah menyeberang ke d5. Hitam dapat merebutnya
+dengan menteri atau mengejarnya memakai kuda. Bandingkan lokasi menteri
+setelah diserang dan hitung berapa perwira yang berkembang dalam proses itu. }
+2...Qxd5 3.Nc3 Qa5 { Kuda b1 muncul dengan tempo. Menteri a5 memandang e1
+melalui b4, c3 dan d2. Begitu pion d2 maju, kuda c3 menjadi terikat terhadap
+raja. } 4.d4 Nf6 5.Nf3 c6 6.Bc4 Bf5 { Pion c6 memperkuat b5 dan menyediakan c7
+sebagai petak mundur menteri. Putih sudah dapat rokade pendek, yang sekaligus
+akan melepaskan kuda c3 dari ikatan. } *
+
+[Event "Bab 12B - Skandinavia"]
+[Site "Halaman 74"]
+[Date "????.??.??"]
+[Round "12.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 d5 2.exd5 { Pion putih telah menyeberang ke d5. Hitam dapat merebutnya
+dengan menteri atau mengejarnya memakai kuda. Bandingkan lokasi menteri
+setelah diserang dan hitung berapa perwira yang berkembang dalam proses itu. }
+2...Qxd5 3.Nc3 Qd6 { Menteri d6 membantu mengawasi e5 dan d4, namun mungkin
+diserang dari b5 atau e4 oleh kuda c3. ...c6 dapat menutup salah satu jalur
+tersebut. } 4.d4 Nf6 5.Nf3 c6 6.Ne5 Nbd7 { Kuda putih masuk ke e5 dengan
+dukungan d4. Kuda b8 mencapai d7 untuk menantangnya. Jika kedua kuda ditukar
+di e5, periksa kembali keamanan menteri d6 terhadap serangan pion. } *
+
+[Event "Bab 12C - Skandinavia"]
+[Site "Halaman 75"]
+[Date "????.??.??"]
+[Round "12.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 d5 2.exd5 { Pion putih telah menyeberang ke d5. Hitam dapat merebutnya
+dengan menteri atau mengejarnya memakai kuda. Bandingkan lokasi menteri
+setelah diserang dan hitung berapa perwira yang berkembang dalam proses itu. }
+2...Nf6 3.d4 { Hitam mengembangkan kuda dahulu. Putih segera membuka jalur
+gajah c1. Sesudah ...Nxd5, pion c dapat mengejar kuda sekaligus menambah
+ruang. } 3...Nxd5 4.c4 Nb6 5.Nf3 g6 6.Nc3 Bg7 { Kuda b6 menekan c4. Dari g7,
+gajah mengintip d4 melalui f6 dan e5. Pertahankan pusat dengan perwira sebelum
+memutuskan bahwa pion d bebas maju. } *
+
+[Event "Bab 13A - Pirc dan pusat lebar"]
+[Site "Halaman 78"]
+[Date "????.??.??"]
+[Round "13.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 d6 2.d4 Nf6 3.Nc3 g6 { Hitam memberi ruang lalu menyiapkan tekanan dari
+g7. Susun tiga rencana Putih berdasarkan tempat raja akan berlindung. Gerak
+pion f dan h akan terasa sangat berbeda jika raja sendiri berakhir di g1. }
+4.f4 Bg7 { Putih membangun barisan pion d4, e4, f4. Pion e bisa maju dengan
+perlindungan dua tetangganya. Hitam perlu menekan barisan itu sebelum Putih
+mengumpulkan semua perwira. } 5.Nf3 O-O 6.Bd3 Na6 7.O-O c5 { Kuda a6 membantu
+...c5 tanpa menutup lajur pion c. Saat d4 diserang, bandingkan d5 yang menutup
+ruang dengan dxc5 yang membuka lajur. Masing-masing mengubah peran gajah g7. }
+*
+
+[Event "Bab 13B - Pirc dan pusat lebar"]
+[Site "Halaman 79"]
+[Date "????.??.??"]
+[Round "13.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 d6 2.d4 Nf6 3.Nc3 g6 { Hitam memberi ruang lalu menyiapkan tekanan dari
+g7. Susun tiga rencana Putih berdasarkan tempat raja akan berlindung. Gerak
+pion f dan h akan terasa sangat berbeda jika raja sendiri berakhir di g1. }
+4.Nf3 Bg7 { Kuda f3 menjaga d4 dan gajah e2 membuka jalan rokade. Putih
+sengaja menunggu arah serangan balik sebelum menambah komitmen pion. } 5.Be2
+O-O 6.O-O c6 7.a4 Nbd7 { ...c6 berpotensi mendukung ...b5 atau ...d5. Pion a4
+membuat ...b5 lebih mahal. Kuda d7 menambah dukungan pada ...e5, sehingga
+Putih perlu kembali memeriksa pusat. } *
+
+[Event "Bab 13C - Pirc dan pusat lebar"]
+[Site "Halaman 80"]
+[Date "????.??.??"]
+[Round "13.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 d6 2.d4 Nf6 3.Nc3 g6 { Hitam memberi ruang lalu menyiapkan tekanan dari
+g7. Susun tiga rencana Putih berdasarkan tempat raja akan berlindung. Gerak
+pion f dan h akan terasa sangat berbeda jika raja sendiri berakhir di g1. }
+4.Be3 Bg7 { Gajah e3 dan menteri d2 membentuk barisan di diagonal menuju h6.
+Pion f3 melindungi e4 sekaligus mengurangi peluang kuda lawan melompat ke g4.
+} 5.Qd2 c6 6.f3 b5 7.O-O-O Nbd7 { Raja putih kini dekat pion b5 lawan. Sebelum
+memainkan Bh6, uji ...b4 yang menyerang kuda c3 dan mengurangi perlindungan
+e4. Kecepatan serangan dapat ditentukan oleh satu tempo. } *
+
+[Event "Bab 14A - Alekhine"]
+[Site "Halaman 83"]
+[Date "????.??.??"]
+[Round "14.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 Nf6 2.e5 Nd5 3.d4 d6 { Kuda hitam bergerak dua kali untuk mengundang pion
+putih maju. Pusat yang luas hanya berguna jika bisa dipertahankan. Putih perlu
+memilih antara mengusir kuda lagi, mengembangkan perwira atau mengurangi
+ketegangan. } 4.Nf3 Bg4 { Kuda f3 menopang e5 dan d4. ...Bg4 menekannya
+terhadap menteri. Gajah e2 mengurangi dampak ikatan dan menyiapkan keamanan
+raja. } 5.Be2 e6 6.O-O Be7 7.c4 Nb6 { Setelah rokade, c4 mengusir kuda dengan
+lebih banyak perwira putih yang siap. Kuda b6 kini mengincar c4. Perhatikan
+perubahan itu sebelum mendorong pion d lagi. } *
+
+[Event "Bab 14B - Alekhine"]
+[Site "Halaman 84"]
+[Date "????.??.??"]
+[Round "14.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 Nf6 2.e5 Nd5 3.d4 d6 { Kuda hitam bergerak dua kali untuk mengundang pion
+putih maju. Pusat yang luas hanya berguna jika bisa dipertahankan. Putih perlu
+memilih antara mengusir kuda lagi, mengembangkan perwira atau mengurangi
+ketegangan. } 4.c4 Nb6 { Pion c4 merebut ruang dan mengusir kuda. Putih lalu
+mengurangi sasaran di pusat dengan menukar pion e5. Hitam bisa memilih pion
+mana yang merebut kembali. } 5.exd6 cxd6 6.Nc3 g6 7.Be3 Bg7 { Dengan ...cxd6,
+lajur c menjadi setengah terbuka bagi Hitam. Pion e7 tetap dapat maju. Gajah
+e3 mendukung d4 sementara Hitam mengarahkan gajah ke diagonal panjang. } *
+
+[Event "Bab 14C - Alekhine"]
+[Site "Halaman 85"]
+[Date "????.??.??"]
+[Round "14.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 Nf6 2.e5 Nd5 3.d4 d6 { Kuda hitam bergerak dua kali untuk mengundang pion
+putih maju. Pusat yang luas hanya berguna jika bisa dipertahankan. Putih perlu
+memilih antara mengusir kuda lagi, mengembangkan perwira atau mengurangi
+ketegangan. } 4.c4 Nb6 5.f4 { Putih mengerahkan seluruh pion c hingga f
+sebelum mengeluarkan perwira. Langkah f4 menopang e5 dan membuat pilihan
+...dxe5 membuka lajur f bagi Putih. } 5...dxe5 6.fxe5 Nc6 7.Be3 Bf5 { Kuda c6
+membidik d4 dan e5, sedangkan gajah f5 keluar sebelum ...e6. Periksa apakah
+Nf3 dapat menolong kedua pion sekaligus dan mempercepat rokade. } *
+
+[Event "Bab 15A - Tiga jalan Sisilia"]
+[Site "Halaman 88"]
+[Date "????.??.??"]
+[Round "15.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nf3 { Pion c5 menantang d4 dari samping. Jika terjadi d4 dan
+...cxd4, Hitam memperoleh lajur c setengah terbuka sementara Putih lebih mudah
+mengembangkan perwira. Lokasi pion d menentukan kecepatan serangan balik. }
+2...Nc6 3.d4 { Kuda c6 mengembangkan diri sambil menekan d4. Setelah
+pertukaran, ...g6 menyiapkan gajah sayap raja tanpa menyentuh pion d7. }
+3...cxd4 4.Nxd4 g6 5.Nc3 Bg7 { Gajah g7 ikut menekan kuda d4 sepanjang
+diagonal. Hitam dapat mempertimbangkan ...d5 dalam satu gerak. Putih bisa
+memilih c4 lebih awal, sebelum kudanya menutup jalan pion tersebut. } *
+
+[Event "Bab 15B - Tiga jalan Sisilia"]
+[Site "Halaman 89"]
+[Date "????.??.??"]
+[Round "15.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nf3 { Pion c5 menantang d4 dari samping. Jika terjadi d4 dan
+...cxd4, Hitam memperoleh lajur c setengah terbuka sementara Putih lebih mudah
+mengembangkan perwira. Lokasi pion d menentukan kecepatan serangan balik. }
+2...g6 3.d4 { Dengan ...g6 lebih dulu, Hitam belum memberi gajah putih sasaran
+kuda di c6. Putih tetap dapat membuka pusat. Perhatikan bahwa menteri putih
+juga bisa menangkap di d4 ketika kuda hitam belum berkembang. } 3...cxd4
+4.Nxd4 Bg7 5.Nc3 Nc6 { Bandingkan posisi akhir dengan jalur A, termasuk siapa
+yang melangkah. Kedua cara tiba di papan yang sama. Perbedaan praktis terjadi
+pada pilihan di tengah perjalanan. } *
+
+[Event "Bab 15C - Tiga jalan Sisilia"]
+[Site "Halaman 90"]
+[Date "????.??.??"]
+[Round "15.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nf3 { Pion c5 menantang d4 dari samping. Jika terjadi d4 dan
+...cxd4, Hitam memperoleh lajur c setengah terbuka sementara Putih lebih mudah
+mengembangkan perwira. Lokasi pion d menentukan kecepatan serangan balik. }
+2...d6 3.d4 { ...d6 mengendalikan e5 dan membebaskan gajah c8. Setelah
+pertukaran di d4, kuda f6 memaksa Putih memperhatikan e4 sebelum mengatur
+serangan. } 3...cxd4 4.Nxd4 Nf6 5.Nc3 a6 { ...a6 menutup b5 bagi kuda atau
+gajah dan menyiapkan perluasan di sayap menteri. Sekarang pion d memerlukan
+langkah kedua untuk mencapai d5. Imbalannya adalah kontrol awal atas e5. } *
+
+[Event "Bab 16A - Naga Dipercepat"]
+[Site "Halaman 93"]
+[Date "????.??.??"]
+[Round "16.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 g6 { Cermati kuda b1 dan pion c2. Keduanya
+ingin melewati atau menempati c3. Bila kuda berjalan dulu, pembentukan ikatan
+Maróczy tertunda. Hitam mengawasi keputusan ini untuk menilai peluang ...d5. }
+5.Nc3 Bg7 { Kuda c3 menjaga e4. Gajah e3 menopang d4. Dengan Bc4, Putih
+menambah pengawasan d5 sehingga terobosan langsung Hitam perlu dihitung ulang.
+} 6.Be3 Nf6 7.Bc4 O-O 8.Bb3 d6 { Bb3 menghindari serangan pion d5 terhadap
+gajah c4. Setelah ...d6, susunannya mendekati Naga biasa. Hitam melepaskan
+kemungkinan melompati d6 dalam satu tempo. } *
+
+[Event "Bab 16B - Naga Dipercepat"]
+[Site "Halaman 94"]
+[Date "????.??.??"]
+[Round "16.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 g6 { Cermati kuda b1 dan pion c2. Keduanya
+ingin melewati atau menempati c3. Bila kuda berjalan dulu, pembentukan ikatan
+Maróczy tertunda. Hitam mengawasi keputusan ini untuk menilai peluang ...d5. }
+5.c4 Bg7 { Pion c4 dan e4 mencengkeram d5. Perhatikan harga yang dibayar,
+diagonal gajah f1 melalui d3 kini berhenti di c4 dan pion d milik Putih sudah
+tidak ada. } 6.Be3 Nf6 7.Nc3 O-O 8.Be2 d6 { Gajah e2 menyiapkan rokade. Hitam
+dapat mengurangi kepadatan dengan menukar satu pasang kuda. Sebelum
+menjalankan ...b5 sebagai sumber permainan, hitung dukungan untuk pion b. } *
+
+[Event "Bab 16C - Naga Dipercepat"]
+[Site "Halaman 95"]
+[Date "????.??.??"]
+[Round "16.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 g6 { Cermati kuda b1 dan pion c2. Keduanya
+ingin melewati atau menempati c3. Bila kuda berjalan dulu, pembentukan ikatan
+Maróczy tertunda. Hitam mengawasi keputusan ini untuk menilai peluang ...d5. }
+5.Nxc6 bxc6 { Putih menghapus kuda c6 dan mengundang pion b7 menduduki petak
+itu. Akibatnya Hitam memperoleh lajur b setengah terbuka dan pion yang dapat
+menopang ...d5. } 6.Qd4 Nf6 7.e5 Nd5 8.Bc4 e6 { Qd4 mengarah ke h8. Kuda f6
+menutup diagonal, lalu e5 mengusirnya tetapi pion e5 sendiri kini menutup
+jalur menteri. Gajah c4 menekan kuda d5, yang dijaga pion c6 dan e6. } *
+
+[Event "Bab 17A - Ikatan Maróczy"]
+[Site "Halaman 98"]
+[Date "????.??.??"]
+[Round "17.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 g6 5.c4 Bg7 6.Be3 { Bayangkan bermain
+sebagai Hitam dengan ruang yang lebih sempit. Kedua pion putih mengendalikan
+d5. Menukar perwira dapat mengurangi sesaknya posisi, tetapi periksa dahulu
+perwira putih mana yang akan mendapat petak baru. } 6...Nf6 7.Nc3 { Kuda f6
+menekan e4, sementara gajah e3 menjaga d4. Hitam menyelesaikan rokade dulu
+karena pembukaan pusat dengan raja di e8 akan berisiko. } 7...O-O 8.Be2 d6
+9.O-O Bd7 10.Rc1 { Gajah d7 membuka jalan benteng ke c8. Putih memasang
+benteng di c1. Selama kuda c3 masih ada di depannya, benteng itu belum bisa
+langsung menjaga pion c4. } *
+
+[Event "Bab 17B - Ikatan Maróczy"]
+[Site "Halaman 99"]
+[Date "????.??.??"]
+[Round "17.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 g6 5.c4 Bg7 6.Be3 { Bayangkan bermain
+sebagai Hitam dengan ruang yang lebih sempit. Kedua pion putih mengendalikan
+d5. Menukar perwira dapat mengurangi sesaknya posisi, tetapi periksa dahulu
+perwira putih mana yang akan mendapat petak baru. } 6...d6 7.Nc3 Nf6 { Pion d6
+mengawasi e5. Begitu gajah putih mencapai e3, ia menjaga kuda d4. Kuda f6
+menutup diagonal g7 sehingga gajah hitam tidak lagi mengincar d4 secara
+langsung. } 8.Be2 O-O 9.O-O Nxd4 10.Bxd4 { Kuda c6 menukar dirinya di d4.
+Gajah putih mengambil kembali dan memiliki sasaran di f6. Jika kuda f6
+bergerak, periksa pertukaran kedua gajah pada diagonal yang baru terbuka. } *
+
+[Event "Bab 17C - Ikatan Maróczy"]
+[Site "Halaman 100"]
+[Date "????.??.??"]
+[Round "17.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 g6 5.c4 Bg7 6.Be3 { Bayangkan bermain
+sebagai Hitam dengan ruang yang lebih sempit. Kedua pion putih mengendalikan
+d5. Menukar perwira dapat mengurangi sesaknya posisi, tetapi periksa dahulu
+perwira putih mana yang akan mendapat petak baru. } 6...d6 7.Nc3 Nh6 { Kuda g8
+memilih h6 agar tidak menutup diagonal g7. Petak f5 menjadi tujuannya. Putih
+menjaga d4 sambil bersiap mengamankan raja. } 8.Be2 O-O 9.O-O f5 10.exf5 Nxf5
+{ Dorongan ...f5 menantang e4 dari sisi lain. Kuda yang mengambil kembali di
+f5 menyerang gajah e3 dan kuda d4. Periksa apakah pertukaran di f5 akan
+mengaktifkan benteng hitam. } *
+
+[Event "Bab 18A - Naga dan dua raja"]
+[Site "Halaman 103"]
+[Date "????.??.??"]
+[Round "18.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 g6 { Gajah hitam akan datang ke
+g7. Pilihan raja putih menentukan apakah pion h aman didorong. Baca arah
+serbuan dari lokasi raja, lalu cari serangan balik di pusat sebelum ikut
+berlomba. } 6.Be3 Bg7 { Pion f3 menjaga e4 dan mencegah kuda f6 mengusik gajah
+lewat g4. Qd2 membersihkan d1 untuk rokade panjang. Gajah c4 ikut membatasi
+...d5. } 7.f3 O-O 8.Qd2 Nc6 9.Bc4 Bd7 10.O-O-O Rc8 { Benteng c8 menunggu kuda
+c6 bergerak. Begitu lajur terbuka, kuda putih di c3 menjadi sasaran dekat
+raja. Putih harus membandingkan waktu untuk h4 dengan ancaman ...Ne5 dan
+...Nc4. } *
+
+[Event "Bab 18B - Naga dan dua raja"]
+[Site "Halaman 104"]
+[Date "????.??.??"]
+[Round "18.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 g6 { Gajah hitam akan datang ke
+g7. Pilihan raja putih menentukan apakah pion h aman didorong. Baca arah
+serbuan dari lokasi raja, lalu cari serangan balik di pusat sebelum ikut
+berlomba. } 6.Be2 Bg7 { Putih segera menyediakan tempat rokade. Ketika raja di
+g1, setiap dorongan pion sayap raja perlu memperhitungkan petak yang ditinggal
+di sekitar raja sendiri. } 7.O-O O-O 8.Be3 Nc6 9.Nb3 Be6 10.f4 { Kuda b3
+menjauh dari garis yang dapat dibuka gajah g7 dan membebaskan d4 bagi gajah
+e3. Pion f4 membantu e5. Hitam harus menghitung apakah ...d5 mungkin sebelum
+Putih menyingkirkan kuda f6 lewat e5. } *
+
+[Event "Bab 18C - Naga dan dua raja"]
+[Site "Halaman 105"]
+[Date "????.??.??"]
+[Round "18.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 g6 { Gajah hitam akan datang ke
+g7. Pilihan raja putih menentukan apakah pion h aman didorong. Baca arah
+serbuan dari lokasi raja, lalu cari serangan balik di pusat sebelum ikut
+berlomba. } 6.g3 Bg7 { Kedua gajah memilih diagonal panjang. Gajah g2 putih
+belum bebas karena ada pion e4. Ia tetap membantu bila pusat berubah dan
+diagonal menuju b7 terbuka. } 7.Bg2 O-O 8.O-O Nc6 9.Nde2 Bd7 { Kuda d4
+dipindah ke e2 agar tidak ditukar di c6. Dari sana ia bisa membantu f4. Hitam
+dapat mengarahkan benteng a8 ke c8 setelah gajah c8 keluar. } *
+
+[Event "Bab 19A - Najdorf"]
+[Site "Halaman 108"]
+[Date "????.??.??"]
+[Round "19.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6 { Pion a6 menjaga b5 tanpa
+langsung mengembangkan perwira. Untuk menilai investasi satu tempo itu,
+perhatikan perbedaan antara ...e5 yang segera mengusir kuda dan ...e6 yang
+tetap mengendalikan d5. } 6.Be3 e5 { ...e5 memaksa kuda d4 mencari pos baru.
+Keuntungan ruang Hitam disertai satu konsesi. Tidak ada lagi pion c atau e
+yang bisa mengusir perwira putih dari d5. } 7.Nb3 Be6 8.f3 Be7 9.Qd2 O-O {
+Kuda di b3 dan pion f3 menjadi bagian persiapan rokade panjang. Gajah e6
+mengawasi d5 dengan tugas ganda, mencegah pendudukan lawan dan menyiapkan
+terobosan sendiri. } *
+
+[Event "Bab 19B - Najdorf"]
+[Site "Halaman 109"]
+[Date "????.??.??"]
+[Round "19.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6 { Pion a6 menjaga b5 tanpa
+langsung mengembangkan perwira. Untuk menilai investasi satu tempo itu,
+perhatikan perbedaan antara ...e5 yang segera mengusir kuda dan ...e6 yang
+tetap mengendalikan d5. } 6.Bg5 e6 { Gajah g5 mengikat kuda f6 terhadap
+menteri. ...e6 menjaga d5 dan membuka petak e7 bagi gajah. Dorongan f4 memberi
+dukungan ekstra bagi e5. } 7.f4 Be7 8.Qf3 Qc7 9.O-O-O Nbd7 { Menteri putih di
+f3 mengawasi wilayah raja, sementara menteri c7 menghadap c2. Sebelum e5,
+hitung ...dxe5 dan apa yang akan terjadi pada kuda f6 setelah lajur terbuka. }
+*
+
+[Event "Bab 19C - Najdorf"]
+[Site "Halaman 110"]
+[Date "????.??.??"]
+[Round "19.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6 { Pion a6 menjaga b5 tanpa
+langsung mengembangkan perwira. Untuk menilai investasi satu tempo itu,
+perhatikan perbedaan antara ...e5 yang segera mengusir kuda dan ...e6 yang
+tetap mengendalikan d5. } 6.Be2 e5 { Gajah e2 memberi raja jalan keluar cepat.
+Setelah ...e5, Putih menerima perpindahan kuda dan menyiapkan permainan
+panjang di sekitar d5. } 7.Nb3 Be7 8.O-O O-O 9.Be3 Be6 { Kedua gajah e3 dan e6
+punya pekerjaan berbeda. Yang pertama mengendalikan b6, yang kedua mengawasi
+d5. Uji gagasan Nd5 dan tentukan buah yang dapat merebut kembali jika gajah
+menukarnya. } *
+
+[Event "Bab 20A - Alapin"]
+[Site "Halaman 113"]
+[Date "????.??.??"]
+[Round "20.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.c3 { Putih ingin mengambil kembali di d4 memakai pion c. Sebelum
+menyetujuinya, Hitam bisa mengganggu e4 atau mengubah pusat lewat ...d5.
+Perhatikan satu biaya c3 yang sering luput, kuda b1 kehilangan petak alaminya.
+} 2...d5 3.exd5 { Dorongan ...d5 menantang e4 sebelum Putih membangun pasangan
+pion. Hitam dapat mengambil kembali dengan menteri karena pion c3 menghalangi
+Nc3. } 3...Qxd5 4.d4 Nf6 5.Nf3 e6 6.Be2 { Putih tetap menempatkan pion di d4.
+Jika ...cxd4 disambut cxd4, pion itu akan terisolasi. Imbalannya adalah
+kebebasan kuda b1 untuk datang ke c3 sambil menyerang menteri. } *
+
+[Event "Bab 20B - Alapin"]
+[Site "Halaman 114"]
+[Date "????.??.??"]
+[Round "20.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.c3 { Putih ingin mengambil kembali di d4 memakai pion c. Sebelum
+menyetujuinya, Hitam bisa mengganggu e4 atau mengubah pusat lewat ...d5.
+Perhatikan satu biaya c3 yang sering luput, kuda b1 kehilangan petak alaminya.
+} 2...Nf6 3.e5 { Kuda f6 mengundang e5. Dari d5 kuda itu menempati petak di
+depan calon pion d4. Putih sekarang harus menopang e5 yang sudah maju. }
+3...Nd5 4.d4 cxd4 5.Nf3 Nc6 6.cxd4 d6 { Hitam menyerang ujung rantai dengan
+...d6. Uji exd6 yang meredakan tekanan tetapi melepaskan ruang. Jika Putih
+bertahan dengan Bc4, periksa pula tekanan pada kuda d5. } *
+
+[Event "Bab 20C - Alapin"]
+[Site "Halaman 115"]
+[Date "????.??.??"]
+[Round "20.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.c3 { Putih ingin mengambil kembali di d4 memakai pion c. Sebelum
+menyetujuinya, Hitam bisa mengganggu e4 atau mengubah pusat lewat ...d5.
+Perhatikan satu biaya c3 yang sering luput, kuda b1 kehilangan petak alaminya.
+} 2...e6 3.d4 { Hitam menyiapkan ...d5 dengan pion e6. Putih berhasil membuat
+pasangan pion untuk sesaat. Pertanyaannya segera berubah menjadi apakah pusat
+akan ditutup. } 3...d5 4.e5 Nc6 5.Nf3 Qb6 6.a3 { Setelah e5, kedua pihak
+mencapai susunan Prancis Maju. Kuda c6 dan menteri b6 kembali menekan d4.
+Pelajar yang mengenali struktur dapat memakai rencana lama tanpa menghafal
+urutan kedua. } *
+
+[Event "Bab 21A - Gambit Menteri"]
+[Site "Halaman 118"]
+[Date "????.??.??"]
+[Round "21.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 d5 2.c4 { Dengan c4, Putih menawarkan pion sayap agar pion d5 melepaskan
+pusat. Hitam dapat menerima, menopang d5 dengan e6, atau memilih c6 supaya
+diagonal gajah c8 masih terbuka. Lihat perbedaan keduanya dari kursi Hitam. }
+2...e6 3.Nc3 { Pion e6 memberi dukungan langsung dan mengizinkan gajah f8
+berkembang. Gajah c8 menunggu di belakang rantai, sehingga perlu rencana
+sendiri. } 3...Nf6 4.cxd5 exd5 5.Bg5 Be7 6.e3 { Setelah pertukaran, pion e6
+meninggalkan diagonal gajah. Putih kini punya lajur c setengah terbuka, Hitam
+punya lajur e. Perbedaan ini mengarahkan pilihan benteng di kemudian hari. } *
+
+[Event "Bab 21B - Gambit Menteri"]
+[Site "Halaman 119"]
+[Date "????.??.??"]
+[Round "21.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 d5 2.c4 { Dengan c4, Putih menawarkan pion sayap agar pion d5 melepaskan
+pusat. Hitam dapat menerima, menopang d5 dengan e6, atau memilih c6 supaya
+diagonal gajah c8 masih terbuka. Lihat perbedaan keduanya dari kursi Hitam. }
+2...dxc4 3.Nf3 { Pion hitam c4 tidak dijaga oleh pion tetangga. Putih bisa
+menyelesaikan perkembangan sambil menyiapkan e3 dan Bxc4. Hitam mendapat waktu
+untuk mengerahkan kuda. } 3...Nf6 4.e3 e6 5.Bxc4 c5 6.O-O { Pion kembali,
+tetapi ...c5 segera menyerang d4. Jika kedua pion c lenyap dan pion e putih
+mengambil di d4, perhatikan potensi pion terisolasi serta perwira aktif yang
+menyertainya. } *
+
+[Event "Bab 21C - Gambit Menteri"]
+[Site "Halaman 120"]
+[Date "????.??.??"]
+[Round "21.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 d5 2.c4 { Dengan c4, Putih menawarkan pion sayap agar pion d5 melepaskan
+pusat. Hitam dapat menerima, menopang d5 dengan e6, atau memilih c6 supaya
+diagonal gajah c8 masih terbuka. Lihat perbedaan keduanya dari kursi Hitam. }
+2...c6 3.Nf3 { Pion c6 menopang d5 tanpa menutup gajah c8. Tawaran c4 tetap
+dapat diterima sesudah Putih menunjukkan lokasi kedua kudanya. } 3...Nf6 4.Nc3
+dxc4 5.a4 Bf5 { Pion a4 menghambat ...b5 yang akan menjaga pion c4. Gajah f5
+hitam keluar sebelum ...e6. Sekarang Putih dapat menyiapkan e3 dan pengambilan
+di c4. } *
+
+[Event "Bab 22A - Gambit Menteri Ditolak"]
+[Site "Halaman 123"]
+[Date "????.??.??"]
+[Round "22.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 d5 2.c4 e6 3.Nc3 Nf6 { Tiga cara memainkan posisi ini bergantung pada
+satu pertanyaan. Apakah Putih ingin menentukan struktur pion sekarang,
+mengikat kuda f6, atau menunda pilihan sampai melihat gajah hitam? Perhatikan
+kebebasan kuda g1. } 4.cxd5 exd5 { Pion c putih ditukar dengan pion d hitam.
+Pion e6 merebut ke d5. Sekarang Hitam punya tiga pion a, b, c menghadapi dua
+pion sayap menteri Putih. } 5.Bg5 Be7 6.e3 O-O 7.Bd3 c6 8.Qc2 { Putih dapat
+menyiapkan b4 atau memakai kuda g1 lewat e2 untuk mendukung f3 dan e4. Gajah
+d3 mengawasi h7. Lokasi kuda menentukan rencana mana yang lebih mudah
+dilaksanakan. } *
+
+[Event "Bab 22B - Gambit Menteri Ditolak"]
+[Site "Halaman 124"]
+[Date "????.??.??"]
+[Round "22.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 d5 2.c4 e6 3.Nc3 Nf6 { Tiga cara memainkan posisi ini bergantung pada
+satu pertanyaan. Apakah Putih ingin menentukan struktur pion sekarang,
+mengikat kuda f6, atau menunda pilihan sampai melihat gajah hitam? Perhatikan
+kebebasan kuda g1. } 4.Bg5 Be7 { Gajah pergi ke g5 sebelum pion e3 menutup
+pintunya. Gajah hitam di e7 menyingkirkan ikatan terhadap menteri dan
+menyiapkan rokade. } 5.e3 O-O 6.Nf3 Nbd7 7.Rc1 c6 8.Bd3 { Putih memasang
+benteng di c1 sebelum menukar. Bila ...dxc4, gajah d3 perlu satu tempo lagi
+untuk mengambil kembali pion. Hitung tempo yang tersedia. } *
+
+[Event "Bab 22C - Gambit Menteri Ditolak"]
+[Site "Halaman 125"]
+[Date "????.??.??"]
+[Round "22.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 d5 2.c4 e6 3.Nc3 Nf6 { Tiga cara memainkan posisi ini bergantung pada
+satu pertanyaan. Apakah Putih ingin menentukan struktur pion sekarang,
+mengikat kuda f6, atau menunda pilihan sampai melihat gajah hitam? Perhatikan
+kebebasan kuda g1. } 4.Nf3 c5 { ...c5 menantang d4 ketika ketegangan di c4
+belum selesai. Putih mengambil di d5 dan Hitam memakai kuda agar pion e6 tidak
+harus berubah menjadi pion d terisolasi. } 5.cxd5 Nxd5 6.e3 Nc6 7.Bd3 Be7
+8.O-O { Gajah d3 dan kuda c3 sudah siap menghadapi pertukaran di d4. Jika
+...cxd4 exd4, identifikasi pion putih yang kehilangan tetangga, lalu cek
+apakah e5 bisa dipakai sebagai pos kuda. } *
+
+[Event "Bab 23A - Slav dan Semi-Slav"]
+[Site "Halaman 128"]
+[Date "????.??.??"]
+[Round "23.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3 { Hitam perlu menentukan fungsi gajah c8
+sebelum menggerakkan pion e. Mengambil di c4, membangun segitiga pion, dan
+memainkan ...a6 memiliki biaya yang berbeda. Amati b5 karena di sanalah pion
+ekstra sering dipertahankan. } 4...dxc4 5.a4 { Setelah Putih mencegah ...b5
+dengan a4, Hitam punya waktu mengembangkan gajah di luar rantai. Pion e6 baru
+maju setelah gajah aman di f5. } 5...Bf5 6.e3 e6 7.Bxc4 Bb4 8.O-O { ...Bb4
+menambah tekanan pada kuda c3. Rokade membebaskan kuda dari ikatan terhadap
+raja, tetapi petak b4 yang ditinggalkan pion a masih menjadi pos berguna bagi
+Hitam. } *
+
+[Event "Bab 23B - Slav dan Semi-Slav"]
+[Site "Halaman 129"]
+[Date "????.??.??"]
+[Round "23.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3 { Hitam perlu menentukan fungsi gajah c8
+sebelum menggerakkan pion e. Mengambil di c4, membangun segitiga pion, dan
+memainkan ...a6 memiliki biaya yang berbeda. Amati b5 karena di sanalah pion
+ekstra sering dipertahankan. } 4...e6 5.e3 { Gajah c8 kini terkunci. Hitam
+mengembangkan kuda terlebih dahulu dan menunggu gajah putih muncul di d3. Baru
+setelah itu ...dxc4 membuat gajah bergerak lagi. } 5...Nbd7 6.Bd3 dxc4 7.Bxc4
+b5 8.Bd3 { ...b5 datang dengan serangan pada gajah c4. Putih telah memakai
+tiga gerakan gajah untuk berakhir kembali di d3. Hitam bisa menyiapkan ...c5
+atau menempatkan gajah di b7. } *
+
+[Event "Bab 23C - Slav dan Semi-Slav"]
+[Site "Halaman 130"]
+[Date "????.??.??"]
+[Round "23.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3 { Hitam perlu menentukan fungsi gajah c8
+sebelum menggerakkan pion e. Mengambil di c4, membangun segitiga pion, dan
+memainkan ...a6 memiliki biaya yang berbeda. Amati b5 karena di sanalah pion
+ekstra sering dipertahankan. } 4...a6 5.c5 { Putih tidak menunggu ...b5.
+Dengan c5, ia menambah ruang dan mengurangi kebebasan pion b, tetapi
+melepaskan tekanan langsung atas d5. } 5...Bf5 6.Bf4 Nbd7 7.e3 e6 8.Bd3 {
+Hitam mengeluarkan gajah c8 sebelum ...e6. Gajah putih d3 menawari pertukaran.
+Jika Hitam ingin merusak rantai, perhatikan kemungkinan ...b6 yang menyerang
+c5. } *
+
+[Event "Bab 24A - Tiga pilihan India"]
+[Site "Halaman 133"]
+[Date "????.??.??"]
+[Round "24.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.c4 e6 { Kuda f6 menguasai e4. Putih punya tiga cara mengatur
+perwira pendukung. Kuda ke c3 mengundang ikatan. Kuda ke f3 menunda Nc3. Pion
+g3 memilih tekanan jarak jauh sambil menyimpan pilihan kedua kuda. } 3.Nc3 Bb4
+{ Kuda c3 mendukung e4. Gajah b4 membatasi kuda sebelum Putih sempat
+mendirikan pusat dua pion. Hitam bisa rokade sejak langkah keempat. } 4.e3 O-O
+5.Bd3 d5 6.Nf3 c5 7.O-O { Dengan ...d5 dan ...c5, Hitam menantang pusat dari
+dua arah. Setelah Putih rokade, ikatan mutlak hilang. Nilai ...Bxc3 sekarang
+lebih bergantung pada struktur pion yang tersisa. } *
+
+[Event "Bab 24B - Tiga pilihan India"]
+[Site "Halaman 134"]
+[Date "????.??.??"]
+[Round "24.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.c4 e6 { Kuda f6 menguasai e4. Putih punya tiga cara mengatur
+perwira pendukung. Kuda ke c3 mengundang ikatan. Kuda ke f3 menunda Nc3. Pion
+g3 memilih tekanan jarak jauh sambil menyimpan pilihan kedua kuda. } 3.Nf3
+Bb4+ { Tanpa kuda di c3, gajah memberi skak. Bd2 menawarkan pertukaran.
+Menteri e7 menjaga gajah b4 melalui d6 dan c5, sehingga Hitam tidak perlu
+langsung menukar. } 4.Bd2 Qe7 5.g3 O-O 6.Bg2 d5 { Putih mengembangkan gajah
+panjang. Pion d5 menahan pengaruh gajah bila kuda f3 pindah. Bila Bxb4 dijawab
+...Qxb4+, periksa petak yang bisa dipakai untuk menutup skak. } *
+
+[Event "Bab 24C - Tiga pilihan India"]
+[Site "Halaman 135"]
+[Date "????.??.??"]
+[Round "24.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.c4 e6 { Kuda f6 menguasai e4. Putih punya tiga cara mengatur
+perwira pendukung. Kuda ke c3 mengundang ikatan. Kuda ke f3 menunda Nc3. Pion
+g3 memilih tekanan jarak jauh sambil menyimpan pilihan kedua kuda. } 3.g3 d5 {
+Pion g3 menyiapkan gajah yang akan menghadap sayap menteri. ...d5 menempatkan
+pion tepat pada diagonal tersebut, yang untuk saat ini juga terhalang kuda f3.
+} 4.Bg2 Be7 5.Nf3 O-O 6.O-O dxc4 { Saat pion d5 mengambil c4, penghalang di d5
+hilang. Kuda f3 masih menutup jalur gajah. Putih dapat mempertimbangkan Qc2
+untuk memburu c4. Hitam hendaknya menghitung apa yang terjadi di b7 sebelum
+menjaga pion dengan ...b5. } *
+
+[Event "Bab 25A - Nimzo-India"]
+[Site "Halaman 138"]
+[Date "????.??.??"]
+[Round "25.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 { Gajah b4 menahan kuda yang membantu e4. Keputusan
+berikutnya menyangkut harga pasangan gajah. Pilih antara memaksa pertukaran,
+menyiapkan tangkapan dengan menteri, atau menyelesaikan pengembangan lebih
+dahulu. } 4.a3 Bxc3+ { Gajah diminta segera menentukan pilihan. Putih sengaja
+mengizinkan pion rangkap karena pion c3 yang baru memperkuat d4. Hitam
+mengambil lalu menyerang d4 dengan ...c5. } 5.bxc3 c5 6.f3 d5 7.cxd5 exd5 {
+Langkah f3 menyiapkan e4 dengan biaya menutup petak kuda g1. Pion c4 kemudian
+ditukar di d5. Perhatikan bahwa kelemahan pion rangkap sudah hilang, tetapi c3
+tetap menjadi sasaran potensial. } *
+
+[Event "Bab 25B - Nimzo-India"]
+[Site "Halaman 139"]
+[Date "????.??.??"]
+[Round "25.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 { Gajah b4 menahan kuda yang membantu e4. Keputusan
+berikutnya menyangkut harga pasangan gajah. Pilih antara memaksa pertukaran,
+menyiapkan tangkapan dengan menteri, atau menyelesaikan pengembangan lebih
+dahulu. } 4.Qc2 O-O { Menteri c2 menjaga c3 dan ikut melihat e4. Hitam memakai
+waktu itu untuk rokade. Ketika a3 datang, pertukaran tidak lagi merusak
+susunan pion putih. } 5.a3 Bxc3+ 6.Qxc3 b6 7.Bg5 Bb7 { Menteri putih di c3
+memakai diagonal yang juga diperebutkan gajah b7. Petak g2 berada di ujung
+jalur gajah itu. Sebelum menukar di f6, cek apakah langkah tersebut
+mengaktifkan menteri hitam. } *
+
+[Event "Bab 25C - Nimzo-India"]
+[Site "Halaman 140"]
+[Date "????.??.??"]
+[Round "25.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 { Gajah b4 menahan kuda yang membantu e4. Keputusan
+berikutnya menyangkut harga pasangan gajah. Pilih antara memaksa pertukaran,
+menyiapkan tangkapan dengan menteri, atau menyelesaikan pengembangan lebih
+dahulu. } 4.e3 O-O { Langkah e3 membuka jalan gajah f1 tetapi mengurung gajah
+c1. Putih mengandalkan pengembangan yang lancar. Hitam dapat memilih kapan
+harus menukar di c3. } 5.Bd3 d5 6.Nf3 c5 7.O-O Nc6 { Kedua kuda hitam ikut
+mengawasi pusat. Jika ...dxc4 Bxc4 diikuti ...cxd4 exd4, pion d4 bisa
+terisolasi. Hitung apakah aktivitas gajah c4 memberi kompensasi yang cukup. }
+*
+
+[Event "Bab 26A - Bogo-India"]
+[Site "Halaman 143"]
+[Date "????.??.??"]
+[Round "26.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.c4 e6 3.Nf3 Bb4+ { Putih sedang kena skak. Gajah dan dua
+kemungkinan langkah kuda dapat menutup diagonal yang sama. Pilihan penghalang
+menentukan apakah pasangan gajah tetap utuh dan apakah posisi berubah menjadi
+Nimzo-India. } 4.Bd2 Bxd2+ { Gajah d2 menghentikan skak sambil menantang gajah
+b4. Hitam menukar agar tak perlu menggerakkannya lagi. Menteri putih
+berkembang tanpa mengubah pion. } 5.Qxd2 O-O 6.g3 d5 7.Bg2 c6 8.O-O { Hitam
+membangun pusat c6–d5–e6. Gajah g2 memandang ke arah d5 di balik kuda f3. Kuda
+b1 masih bisa memakai c3 karena d2 ditempati menteri. } *
+
+[Event "Bab 26B - Bogo-India"]
+[Site "Halaman 144"]
+[Date "????.??.??"]
+[Round "26.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.c4 e6 3.Nf3 Bb4+ { Putih sedang kena skak. Gajah dan dua
+kemungkinan langkah kuda dapat menutup diagonal yang sama. Pilihan penghalang
+menentukan apakah pasangan gajah tetap utuh dan apakah posisi berubah menjadi
+Nimzo-India. } 4.Nbd2 b6 { Kuda d2 untuk sementara menghambat gajah c1. Putih
+dapat memancing pertukaran lewat a3. Saat gajah mengambil di d2, hambatan tadi
+justru hilang. } 5.a3 Bxd2+ 6.Bxd2 Bb7 7.e3 O-O { Gajah b7 hitam membidik f3
+melalui e4. Putih memiliki dua gajah, sehingga membuka pusat kelak bisa
+menguntungkan. Hitam dapat menguji d4 dengan ...c5 sebelum gajah f1
+berkembang. } *
+
+[Event "Bab 26C - Bogo-India"]
+[Site "Halaman 145"]
+[Date "????.??.??"]
+[Round "26.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.c4 e6 3.Nf3 Bb4+ { Putih sedang kena skak. Gajah dan dua
+kemungkinan langkah kuda dapat menutup diagonal yang sama. Pilihan penghalang
+menentukan apakah pasangan gajah tetap utuh dan apakah posisi berubah menjadi
+Nimzo-India. } 4.Nc3 O-O { Kuda b1 memilih c3. Susun ulang posisi lewat d4 Nf6
+c4 e6 Nc3 Bb4 Nf3 O-O. Hasilnya sama, sehingga pemain dapat memakai rencana
+Nimzo-India. } 5.Bg5 h6 6.Bh4 c5 7.e3 cxd4 8.exd4 { Gajah h4 masih mengikat
+kuda f6 terhadap menteri. Putih memiliki pion c4 dan d4 berdampingan. Jika
+...d5 datang, periksa konsekuensi cxd5 dibanding menjaga ketegangan. } *
+
+[Event "Bab 27A - India Raja"]
+[Site "Halaman 148"]
+[Date "????.??.??"]
+[Round "27.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 { Hitam membiarkan Putih mendirikan pusat
+lebar. Pion d6 membatasi e5 sambil menyiapkan ...e5 sendiri. Setelah pusat
+tertutup, arah serangan bisa diperkirakan dari ujung rantai pion
+masing-masing. } 5.Nf3 O-O { Putih mengembangkan sayap raja tanpa memperlemah
+pion pelindung. ...e5 mengajukan pertanyaan pada pion d4. Setelah kedua raja
+aman, d5 datang dengan serangan pada kuda c6. } 6.Be2 e5 7.O-O Nc6 8.d5 Ne7 {
+Kuda kembali ke e7. Rantai d6–e5 mengarah ke sayap raja Putih, sementara e4–d5
+mengarah ke sayap menteri. Bandingkan persiapan ...f5 dengan c5 dan periksa
+lajur mana yang bisa terbuka dulu. } *
+
+[Event "Bab 27B - India Raja"]
+[Site "Halaman 149"]
+[Date "????.??.??"]
+[Round "27.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 { Hitam membiarkan Putih mendirikan pusat
+lebar. Pion d6 membatasi e5 sambil menyiapkan ...e5 sendiri. Setelah pusat
+tertutup, arah serangan bisa diperkirakan dari ujung rantai pion
+masing-masing. } 5.f3 O-O { Langkah f3 memperkuat e4 tetapi membuat kuda g1
+mencari rute lain. ...c5 menantang d4 sebelum Putih menuntaskan pengembangan.
+Pion d5 memberi ruang dan mengunci c5. } 6.Be3 c5 7.d5 e6 8.Qd2 exd5 9.cxd5 {
+Setelah pertukaran di d5, Putih memiliki lajur c setengah terbuka sementara
+Hitam dapat menekan e4 lewat lajur e. Sebelum rokade panjang, hitung kecepatan
+...b5. } *
+
+[Event "Bab 27C - India Raja"]
+[Site "Halaman 150"]
+[Date "????.??.??"]
+[Round "27.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 { Hitam membiarkan Putih mendirikan pusat
+lebar. Pion d6 membatasi e5 sambil menyiapkan ...e5 sendiri. Setelah pusat
+tertutup, arah serangan bisa diperkirakan dari ujung rantai pion
+masing-masing. } 5.f4 O-O { Putih menambah ruang dengan f4 dan mempertahankan
+akses ke f3 bagi kuda. Hitam ingin merusak dasar pusat lebih dulu, sehingga
+...c5 diikuti ...e6 patut dipertimbangkan. } 6.Nf3 c5 7.d5 e6 8.Be2 exd5
+9.cxd5 { Dibanding jalur B, kuda f3 sudah keluar tetapi e4 tidak lagi dijaga
+pion f. Kuda c3 memikul tugas penting. Jika kuda itu terusir, periksa tekanan
+...Re8. } *
+
+[Event "Bab 28A - Grünfeld"]
+[Site "Halaman 153"]
+[Date "????.??.??"]
+[Round "28.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.c4 g6 3.Nc3 d5 { Berbeda dari India Raja, Hitam menantang pusat
+sebelum gajah mencapai g7. Jika Putih menukar di d5, ia bisa membangun pusat
+besar sambil mengusir kuda. Hitam justru menginginkan sasaran itu. } 4.cxd5
+Nxd5 { Putih membangun e4 dengan serangan pada kuda d5. Kuda itu menukar diri
+di c3 dan menarik pion b ke pusat. Sekarang Putih punya rantai c3–d4–e4 dengan
+d4 sebagai titik penting. } 5.e4 Nxc3 6.bxc3 Bg7 7.Nf3 c5 { Bersama gajah g7,
+pion c5 menguji d4. Kuda f3 dan pion c3 menjaganya. Jangan hanya menghitung
+penyerang. Setelah ...cxd4 cxd4, periksa kemungkinan ...Nc6 yang memperbarui
+tekanan. } *
+
+[Event "Bab 28B - Grünfeld"]
+[Site "Halaman 154"]
+[Date "????.??.??"]
+[Round "28.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.c4 g6 3.Nc3 d5 { Berbeda dari India Raja, Hitam menantang pusat
+sebelum gajah mencapai g7. Jika Putih menukar di d5, ia bisa membangun pusat
+besar sambil mengusir kuda. Hitam justru menginginkan sasaran itu. } 4.Nf3 Bg7
+{ Menteri b3 menambah tekanan pada d5 dan membidik b7. Hitam dapat mengambil
+c4 untuk memancing menteri bergerak lagi, lalu memakai tempo itu untuk rokade.
+} 5.Qb3 dxc4 6.Qxc4 O-O 7.e4 { Putih memperoleh d4 dan e4 tanpa menciptakan
+pion rangkap. Menteri c4 dapat menjadi sasaran ...Be6 atau ...Na6 diikuti
+...c5. Bandingkan kesiapan kedua raja sebelum menambah ruang. } *
+
+[Event "Bab 28C - Grünfeld"]
+[Site "Halaman 155"]
+[Date "????.??.??"]
+[Round "28.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.c4 g6 3.Nc3 d5 { Berbeda dari India Raja, Hitam menantang pusat
+sebelum gajah mencapai g7. Jika Putih menukar di d5, ia bisa membangun pusat
+besar sambil mengusir kuda. Hitam justru menginginkan sasaran itu. } 4.Bf4 Bg7
+{ Gajah putih keluar sebelum e3. Dorongan ...c5 memaksa Putih mengambil
+keputusan di pusat. Mengambil di c5 meninggalkan pusat lebih longgar. } 5.e3
+O-O 6.Nf3 c5 7.dxc5 Qa5 { Menteri a5 membidik c5 dan menekan kuda c3 yang
+masih terikat terhadap raja. Putih harus menilai apakah mempertahankan pion
+itu sepadan dengan keterlambatan rokade. } *
+
+[Event "Bab 29A - Sistem London"]
+[Site "Halaman 158"]
+[Date "????.??.??"]
+[Round "29.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.Nf3 e6 3.Bf4 { Gajah f4 keluar sebelum e3. Akibatnya b2 kehilangan
+pelindung asalnya. Susunan yang nyaman untuk Putih dapat diuji lewat ...c5,
+...b6 atau penempatan pion di d5. Jangan menggerakkan pion c secara otomatis.
+} 3...d5 4.e3 { ...Bd6 menantang gajah aktif Putih. Dengan Bg3, Putih
+membiarkan tangkapan terjadi di petak yang bisa direbut kembali oleh pion h
+dan membuka lajur bagi benteng. } 4...Bd6 5.Bg3 O-O 6.Bd3 c5 7.c3 { Hitam
+menekan d4 dengan ...c5. Pion c3 menyangga pusat dan membuka jalan Qb3.
+Perhatikan bahwa kuda b1 sekarang lebih mungkin harus memakai d2. } *
+
+[Event "Bab 29B - Sistem London"]
+[Site "Halaman 159"]
+[Date "????.??.??"]
+[Round "29.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.Nf3 e6 3.Bf4 { Gajah f4 keluar sebelum e3. Akibatnya b2 kehilangan
+pelindung asalnya. Susunan yang nyaman untuk Putih dapat diuji lewat ...c5,
+...b6 atau penempatan pion di d5. Jangan menggerakkan pion c secara otomatis.
+} 3...c5 4.e3 { Pion c meninggalkan c7, membuka jalan bagi menteri ke b6. Dari
+sana ia menekan b2 dan d4. Kuda c3 membawa ancaman Nb5 sehingga Hitam perlu
+memeriksa c7. } 4...Qb6 5.Nc3 a6 6.Rb1 cxd4 7.exd4 { ...a6 mengendalikan b5.
+Rb1 menjaga b2 dengan benteng setelah kuda menyingkir. Putih masih bisa
+mengembangkan gajah f1 tetapi tidak lagi punya hak rokade panjang. } *
+
+[Event "Bab 29C - Sistem London"]
+[Site "Halaman 160"]
+[Date "????.??.??"]
+[Round "29.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.Nf3 e6 3.Bf4 { Gajah f4 keluar sebelum e3. Akibatnya b2 kehilangan
+pelindung asalnya. Susunan yang nyaman untuk Putih dapat diuji lewat ...c5,
+...b6 atau penempatan pion di d5. Jangan menggerakkan pion c secara otomatis.
+} 3...b6 4.e3 { Gajah sayap menteri Hitam berkembang menuju b7 dan mengincar
+e4. Putih memakai Bd3 dan Nbd2 agar e4 bisa didorong dengan dukungan perwira.
+} 4...Bb7 5.Bd3 Be7 6.Nbd2 O-O 7.O-O { Kedua raja sudah aman. Sebelum e4,
+hitung pengaruh kuda f6 dan gajah b7 pada petak itu. Pilihan lain bagi Putih
+ialah Ne5, dengan dukungan pion d4 dan gajah f4. } *
+
+[Event "Bab 30A - Pertahanan Belanda"]
+[Site "Halaman 163"]
+[Date "????.??.??"]
+[Round "30.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 f5 2.g3 Nf6 3.Bg2 { Pion f5 segera mengontrol e4 tetapi menjauh dari
+raja. Hitam harus memilih letak gajah f8 dan struktur pion d. Ketiga pilihan
+berikut sama-sama menggunakan f5 dengan tujuan berbeda. } 3...e6 4.Nf3 { Pion
+e6 menjaga f5 dan membuka gajah f8. Dengan ...d5, Hitam memasang kendali kuat
+atas e4. Harga yang dibayar terlihat pada petak gelap e5 dan gajah c8. }
+4...d5 5.O-O Bd6 6.c4 c6 7.Nc3 O-O { Gajah d6 memandang h2, tetapi serangan
+membutuhkan perwira tambahan. Putih dapat mempertimbangkan Ne5. Sebagai Hitam,
+cari rute gajah c8 lewat d7 dan e8 ketika keadaan memungkinkan. } *
+
+[Event "Bab 30B - Pertahanan Belanda"]
+[Site "Halaman 164"]
+[Date "????.??.??"]
+[Round "30.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 f5 2.g3 Nf6 3.Bg2 { Pion f5 segera mengontrol e4 tetapi menjauh dari
+raja. Hitam harus memilih letak gajah f8 dan struktur pion d. Ketiga pilihan
+berikut sama-sama menggunakan f5 dengan tujuan berbeda. } 3...g6 4.Nf3 { Gajah
+g7 mendukung permainan petak gelap dan susunannya menyerupai India Raja dengan
+pion f sudah maju. Putih segera menyelesaikan rokade untuk menghindari kejutan
+di pusat. } 4...Bg7 5.O-O O-O 6.c4 d6 7.Nc3 { Pion d6 mendukung ...e5, tetapi
+Hitam harus memperhatikan d5 yang membatasi ruang. Kuda c3 dan pion d4
+bersama-sama mengontrol e5. Hitung pertukaran sebelum dorongan. } *
+
+[Event "Bab 30C - Pertahanan Belanda"]
+[Site "Halaman 165"]
+[Date "????.??.??"]
+[Round "30.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 f5 2.g3 Nf6 3.Bg2 { Pion f5 segera mengontrol e4 tetapi menjauh dari
+raja. Hitam harus memilih letak gajah f8 dan struktur pion d. Ketiga pilihan
+berikut sama-sama menggunakan f5 dengan tujuan berbeda. } 3...e6 4.c4 { Dengan
+...Be7, Hitam memilih rokade cepat. Menahan pion d di d6 menjaga pilihan ...e5
+dan menghindari lubang e5 permanen khas Stonewall. } 4...Be7 5.Nc3 O-O 6.Nf3
+d6 7.O-O { Kuda f6 mengawasi e4 bersama pion f5. Bila menteri hitam menuju e8
+lalu h5, Putih dapat mencari permainan di pusat. Periksa apakah d5 akan
+membuat pion e6 menjadi sasaran. } *
+
+[Event "Bab 31A - Pembukaan Inggris"]
+[Site "Halaman 168"]
+[Date "????.??.??"]
+[Round "31.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.c4 { Putih mengendalikan d5 dari sayap tanpa mengunci pion d. Sebagai Hitam,
+pilih apakah akan membalik pola Sisilia, meniru pion c, atau menunggu
+keputusan Putih dengan kuda. Tugas terpenting adalah mengenali transposisi. }
+1...e5 2.Nc3 { Pion e5 merebut ruang, tetapi pion c4 dapat ditukar dengan pion
+d jika Hitam menantang pusat. Kuda c3 dan pion c4 bersama-sama mengawasi d5. }
+2...Nf6 3.g3 d5 4.cxd5 Nxd5 5.Bg2 Nb6 { Gajah g2 dan kuda c3 menekan kuda d5
+sehingga Hitam menariknya. Putih memperoleh lajur c setengah terbuka. Tempo
+ekstra tidak berarti semua rencana Sisilia bisa disalin begitu saja. } *
+
+[Event "Bab 31B - Pembukaan Inggris"]
+[Site "Halaman 169"]
+[Date "????.??.??"]
+[Round "31.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.c4 { Putih mengendalikan d5 dari sayap tanpa mengunci pion d. Sebagai Hitam,
+pilih apakah akan membalik pola Sisilia, meniru pion c, atau menunggu
+keputusan Putih dengan kuda. Tugas terpenting adalah mengenali transposisi. }
+1...c5 2.Nc3 { Kedua pion c menahan dorongan pion d lawan. Putih mengembangkan
+kuda f3 untuk mendukung terobosan d4. Hitam menyiapkan gajah g7. } 2...Nc6
+3.Nf3 g6 4.d4 cxd4 5.Nxd4 { Pion c4 Putih bertahan sedangkan pion c hitam
+sudah ditukar. Jika Putih sempat memainkan e4, kita mungkin kembali ke
+Maróczy. Periksa apakah Hitam bisa menantang pusat sebelum itu. } *
+
+[Event "Bab 31C - Pembukaan Inggris"]
+[Site "Halaman 170"]
+[Date "????.??.??"]
+[Round "31.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.c4 { Putih mengendalikan d5 dari sayap tanpa mengunci pion d. Sebagai Hitam,
+pilih apakah akan membalik pola Sisilia, meniru pion c, atau menunggu
+keputusan Putih dengan kuda. Tugas terpenting adalah mengenali transposisi. }
+1...Nf6 2.Nc3 { Kuda f6 fleksibel dan ...e6 membuka jalan gajah f8. Hitam
+menunggu apakah Putih akan bermain g3 atau memilih masuk ke keluarga d4. }
+2...e6 3.Nf3 d5 4.d4 Bb4 { Dengan d4 dan ...Bb4, posisi menjadi pertahanan
+Ragozin. Susun ulang lewat d4 d5 c4 e6 Nc3 Nf6 Nf3 Bb4. Pin terhadap raja kini
+sama persis. } *
+
+[Event "Bab 32A - Réti dan transposisi"]
+[Site "Halaman 173"]
+[Date "????.??.??"]
+[Round "32.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.Nf3 d5 2.c4 { Putih menekan d5 tanpa menaruh pion di d4. Hitam dapat maju,
+mengambil, atau menjaga pion. Identifikasi kapan permainan tetap berciri sayap
+dan kapan satu dorongan pion memindahkannya ke keluarga lain. } 2...d4 3.g3 {
+Ketika pion d maju ke d4, pion c4 tidak dapat menangkapnya lagi. Putih bisa
+menyerang pangkal rantainya nanti lewat e3, atau menyiapkan b4 jika Hitam
+mendukungnya dengan ...c5. } 3...Nc6 4.Bg2 e5 5.d3 Nf6 6.O-O { Pion e5 menjaga
+d4. Gajah g2 tertutup kuda f3 untuk sementara. Jika Putih menukar pion dengan
+e3 dan ...dxe3, pikirkan lajur mana yang terbuka dan buah mana yang dapat
+mengambil kembali. } *
+
+[Event "Bab 32B - Réti dan transposisi"]
+[Site "Halaman 174"]
+[Date "????.??.??"]
+[Round "32.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.Nf3 d5 2.c4 { Putih menekan d5 tanpa menaruh pion di d4. Hitam dapat maju,
+mengambil, atau menjaga pion. Identifikasi kapan permainan tetap berciri sayap
+dan kapan satu dorongan pion memindahkannya ke keluarga lain. } 2...dxc4 3.e3
+{ Hitam melepaskan d5 demi pion c4. Putih memakai e3 agar gajah f1 dapat
+mengambil sambil berkembang. Kuda f3 sudah siap menjaga d4. } 3...Nf6 4.Bxc4
+e6 5.O-O c5 6.d4 { Ketika pion d4 akhirnya maju, terbentuk posisi yang juga
+dapat dicapai dari Gambit Menteri Diterima. Periksa peran ...c5 dan risiko
+pion d terisolasi setelah pertukaran. } *
+
+[Event "Bab 32C - Réti dan transposisi"]
+[Site "Halaman 175"]
+[Date "????.??.??"]
+[Round "32.3"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.Nf3 d5 2.c4 { Putih menekan d5 tanpa menaruh pion di d4. Hitam dapat maju,
+mengambil, atau menjaga pion. Identifikasi kapan permainan tetap berciri sayap
+dan kapan satu dorongan pion memindahkannya ke keluarga lain. } 2...e6 3.g3 {
+Dengan ...e6, Hitam memilih pertahanan kokoh. Putih mengembangkan gajah g2
+dahulu. Sepanjang pion d belum bergerak, pilihan d3 dan d4 masih terbuka. }
+3...Nf6 4.Bg2 Be7 5.O-O O-O 6.d4 { Langkah d4 menghasilkan Catalan Tertutup
+pada tahap ini. Jika ...dxc4 menyusul, perhatian beralih ke pemulihan pion dan
+diagonal a8–h1. Bandingkan dengan bab 24. } *
+
+[Event "Studi partai klasik"]
+[Site "Paris"]
+[Date "1858.??.??"]
+[Round "?"]
+[White "Paul Morphy"]
+[Black "Adipati Brunswick dan Count Isouard"]
+[Result "1-0"]
+
+1.e4 e5 2.Nf3 d6 3.d4 Bg4 4.dxe5 Bxf3 5.Qxf3 dxe5 6.Bc4 Nf6 { Gajah c4
+mengarahkan pandangan ke f7. Menteri putih sudah berada di f3. Dapatkah ia
+bergerak ke petak yang tetap mengancam f7 sekaligus mengusik pion di sisi
+lain? } 7.Qb3 Qe7 8.Nc3 c6 { Qb3 menambah tekanan pada f7 dan menyerang b7.
+Setelah ...Qe7, Morphy memilih Nc3 agar lebih banyak perwira bisa ikut
+bermain. Coba 8.Qxb7 Qb4+. Hitam mendapatkan kesempatan menawarkan pertukaran
+menteri. } 9.Bg5 b5 { ...b5 menyerang gajah c4. Periksa apakah pion c6 bisa
+dipancing menjauh. Bila gajah putih mencapai b5 dengan skak, perwira mana yang
+akan terpaksa menutup serangan? } 10.Nxb5 cxb5 11.Bxb5+ Nbd7 12.O-O-O Rd8 {
+Nxb5 mengundang ...cxb5 sehingga Bxb5+ dapat dimainkan. Setelah ...Nbd7,
+rokade panjang menaruh benteng di d1 dengan satu gerakan. Raja aman dan
+tekanan di lajur d meningkat sekaligus. } 13.Rxd7 Rxd7 14.Rd1 Qe6 { Benteng
+pertama telah ditukar di d7. Benteng kedua datang dari h1. Benteng d7 terikat
+oleh gajah b5 terhadap raja e8. Cari urutan skak agar penjaga d8 meninggalkan
+petaknya. } 15.Bxd7+ Nxd7 16.Qb8+ Nxb8 17.Rd8# { Gajah b5 mengambil di d7 dan
+kuda f6 merebut kembali. Qb8+ memaksa kuda d7 ke b8 karena raja tidak dapat
+lolos. Benteng masuk ke d8 dengan perlindungan gajah g5. Putih menang skakmat.
+}  1-0
+
+[Event "Studi partai klasik"]
+[Site "Berlin (menurut tradisi)"]
+[Date "1852.??.??"]
+[Round "?"]
+[White "Adolf Anderssen"]
+[Black "Jean Dufresne"]
+[Result "1-0"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.b4 Bxb4 { Gajah hitam baru saja menerima pion
+b4. Temukan cara menyerang gajah sambil menyiapkan d4. Setelah pusat terbuka,
+periksa kapan raja putih perlu segera pergi. } 5.c3 Ba5 6.d4 exd4 7.O-O d3
+8.Qb3 Qf6 { Langkah c3 dan d4 memberi ruang bagi Putih. Hitam mendorong pion
+ke d3 sesudah rokade. Qb3 menekan f7, tetapi ...Qf6 ikut mengawasi f7 dan
+menambah tekanan pada kuda f3. } 9.e5 Qg6 10.Re1 Nge7 11.Ba3 b5 12.Qxb5 Rb8 {
+Benteng b8 mengusir menteri dari b5. Perhatikan kuda b1 dan pion hitam d3.
+Lewat petak mana kuda dapat berkembang sekaligus membuka jalur benteng a1? }
+13.Qa4 Bb6 14.Nbd2 Bb7 15.Ne4 Qf5 16.Bxd3 Qh5 { Kuda menuju d2 lalu e4 dan
+langsung menyerang menteri f6. Gajah c4 akhirnya mengambil pion d3. Gajah a3
+mengawasi e7 sehingga benteng e1 punya sasaran di depan raja. } 17.Nf6+ gxf6
+18.exf6 Rg8 19.Rad1 Qxf3 { Menteri hitam telah merebut kuda f3 dan mengancam
+di g2. Raja putih terlihat lebih terancam. Hitung semua skak pada e7 dan d7
+sebelum memindahkan buah untuk bertahan. } 20.Rxe7+ Nxe7 21.Qxd7+ Kxd7 22.Bf5+
+Ke8 23.Bd7+ Kf8 24.Bxe7# { Rxe7+ menarik kuda c6 ke e7. Qxd7+ menarik raja ke
+d7. Bf5+ membuka serangan benteng d1 sekaligus memberi skak dengan gajah.
+Susunan mat di sini memakai kelanjutan klasik yang dipublikasikan. }  1-0
+
+[Event "Studi partai klasik"]
+[Site "Breslau"]
+[Date "1912.??.??"]
+[Round "?"]
+[White "Stepan Levitsky"]
+[Black "Frank Marshall"]
+[Result "0-1"]
+
+1.d4 e6 2.e4 d5 3.Nc3 c5 4.Nf3 Nc6 { Pertandingan dimulai dengan d4 tetapi
+sesudah e4 dan ...d5 muncul struktur Prancis. Petakan kedua kuda yang menekan
+d5. Apa yang terjadi jika Putih menukar di d5 kemudian mengambil c5? } 5.exd5
+exd5 6.Be2 Nf6 7.O-O Be7 8.Bg5 O-O 9.dxc5 Be6 { Setelah dxc5, pion d5 hitam
+tidak mempunyai pion tetangga di lajur c maupun e. ...Be6 mempertahankannya
+sambil mengembangkan perwira. Gajah e7 siap mengambil c5 jika waktunya tepat.
+} 10.Nd4 Bxc5 11.Nxe6 { Kuda putih mengambil gajah di e6. Dengan pion mana
+Hitam dapat menangkap kembali sekaligus memberi benteng f8 sebuah lajur
+setengah terbuka? Lacak calon tujuan benteng itu. } 11...fxe6 12.Bg4 Qd6
+13.Bh3 Rae8 14.Qd2 Bb4 15.Bxf6 Rxf6 { ...fxe6 memberi Hitam pion di e6 yang
+mendukung d5. Setelah Bxf6, benteng f8 tiba di f6 melalui lajur yang
+dikosongkan pion itu. Kini ia bisa bergerak mendatar ke sayap raja. } 16.Rad1
+Qc5 17.Qe2 Bxc3 18.bxc3 Qxc3 19.Rxd5 Nd4 20.Qh5 Ref8 21.Re5 Rh6 22.Qg5 Rxh3
+23.Rc5 { Benteng c5 menyerang menteri c3. Sebelum menyelamatkan menteri,
+perhatikan benteng h3, kuda d4 dan raja g1. Cari ancaman mat yang tetap
+bekerja jika menteri dikorbankan. } 23...Qg3 { Putih menyerah setelah ...Qg3.
+Uji tiga tangkapan. 24.hxg3 Ne2# mengakhiri permainan. Setelah 24.fxg3 Ne2+
+25.Kh1 Rxf1# juga mat. Pada 24.Qxg3 Ne2+ 25.Kh1 Nxg3+ kuda merebut menteri. }
+0-1
+
+[Event "Perbandingan 1 - Haruskah kuda merebut d5?"]
+[Site "Halaman 209"]
+[Date "????.??.??"]
+[Round "1.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 { Hitam dapat merebut pion dengan
+kuda atau mengusir gajah terlebih dahulu. Sesudah tiap pilihan, periksa apakah
+f7 masih diserang dua kali. } 5...Nxd5 6.Nxf7 Kxf7 7.Qf3+ Ke6 8.Nc3 { Kuda di
+f7 menggarpu menteri dan benteng. Raja mengambilnya, lalu Qf3+ menyerang
+sepanjang lajur f. Di e6 raja menjaga kuda d5, tetapi Nc3 segera menambah
+tekanan. } *
+
+[Event "Perbandingan 1 - Haruskah kuda merebut d5?"]
+[Site "Halaman 209"]
+[Date "????.??.??"]
+[Round "1.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 { Hitam dapat merebut pion dengan
+kuda atau mengusir gajah terlebih dahulu. Sesudah tiap pilihan, periksa apakah
+f7 masih diserang dua kali. } 5...Na5 6.Bb5+ c6 7.dxc6 bxc6 8.Be2 h6 { Kuda di
+a5 mengusir gajah. Setelah serangkaian pertukaran, ...h6 mengusir penyerang
+kedua. Hitam kehilangan pion, tetapi rajanya belum bergerak dan tetap punya
+hak rokade. } *
+
+[Event "Perbandingan 2 - Pion gratis atau lajur terbuka?"]
+[Site "Halaman 210"]
+[Date "????.??.??"]
+[Round "2.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Bxc6 dxc6 { Kuda f3 bisa menangkap e5. Buka lajur
+d dengan mata terlebih dahulu. Jika menteri hitam masuk, petak mana yang
+diserangnya sekaligus? } 5.Nxe5 Qd4 6.Nf3 Qxe4+ 7.Qe2 Qxe2+ 8.Kxe2 { Putih
+menutup skak dengan menteri, lalu mengambil kembali di e2. Jumlah pion
+seimbang. Putih tidak dapat rokade lagi, meski ketiadaan menteri mengurangi
+bahaya terhadap rajanya. } *
+
+[Event "Perbandingan 2 - Pion gratis atau lajur terbuka?"]
+[Site "Halaman 210"]
+[Date "????.??.??"]
+[Round "2.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Bxc6 dxc6 { Kuda f3 bisa menangkap e5. Buka lajur
+d dengan mata terlebih dahulu. Jika menteri hitam masuk, petak mana yang
+diserangnya sekaligus? } 5.O-O f6 6.d4 exd4 7.Nxd4 { Putih menukar pion d
+dengan pion e5 dan mempertahankan kuda di pusat. Pion f6 menghalangi kuda g8.
+Hitam perlu mencari rute lain sambil mengaktifkan pasangan gajah. } *
+
+[Event "Perbandingan 3 - Saat simetri gagal"]
+[Site "Halaman 211"]
+[Date "????.??.??"]
+[Round "3.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nf6 3.Nxe5 Nxe4 4.Qe2 { Menteri e2 memandang raja e8 melalui dua
+kuda. Hitam harus memperhatikan apa yang terbuka ketika kedua kuda itu pergi.
+} 4...Nf6 5.Nc6+ Qe7 6.Nxe7 Bxe7 { Kuda yang tiba di c6 mengancam d8 dan
+membuka skak di lajur e. ...Qe7 menutupnya, tetapi menteri jatuh. Setelah
+...Bxe7, Putih berhasil menukar kuda dengan menteri. } *
+
+[Event "Perbandingan 3 - Saat simetri gagal"]
+[Site "Halaman 211"]
+[Date "????.??.??"]
+[Round "3.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 Nf6 3.Nxe5 Nxe4 4.Qe2 { Menteri e2 memandang raja e8 melalui dua
+kuda. Hitam harus memperhatikan apa yang terbuka ketika kedua kuda itu pergi.
+} 4...Qe7 5.Qxe4 d6 6.d4 dxe5 7.dxe5 Nc6 { Menteri hitam menutup garis sebelum
+kuda meninggalkan e4. Pion d menyerang kuda e5 dan pertukaran menghilangkan
+kedua kuda. ...Nc6 menambah tekanan pada e5. } *
+
+[Event "Perbandingan 4 - Urutan tangkapan di Philidor"]
+[Site "Halaman 212"]
+[Date "????.??.??"]
+[Round "4.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 d6 3.d4 Bg4 4.dxe5 { Hitam bisa merebut pion sekarang atau
+menghapus kuda f3 dahulu. Periksa siapa yang berhak mengambil di d8 setelah
+pion d6 bergerak. } 4...dxe5 5.Qxd8+ Kxd8 6.Nxe5 Be6 { Ketika pion d6 pergi,
+menteri putih bisa langsung mencapai d8. Sesudah raja mengambil, Nxe5
+memenangi pion dan menyerang gajah. ...Be6 menyelamatkan gajah, tetapi hak
+rokade hilang. } *
+
+[Event "Perbandingan 4 - Urutan tangkapan di Philidor"]
+[Site "Halaman 212"]
+[Date "????.??.??"]
+[Round "4.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 e5 2.Nf3 d6 3.d4 Bg4 4.dxe5 { Hitam bisa merebut pion sekarang atau
+menghapus kuda f3 dahulu. Periksa siapa yang berhak mengambil di d8 setelah
+pion d6 bergerak. } 4...Bxf3 5.Qxf3 dxe5 6.Bc4 Nf6 7.Qb3 { Dengan menukar kuda
+dulu, Hitam menarik menteri putih dari d1. Akibatnya lajur d yang terbuka
+tidak lagi langsung menghasilkan pertukaran. Biayanya adalah tekanan pada f7
+dan b7. } *
+
+[Event "Perbandingan 5 - Pusat mendahului serangan"]
+[Site "Halaman 213"]
+[Date "????.??.??"]
+[Round "5.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nc3 Nc6 3.f4 g6 4.Nf3 Bg7 5.Bc4 e6 6.O-O Nge7 7.d3 O-O 8.Qe1 d5 {
+Putih ingin mendorong menteri ke h4. Langkah terakhir Hitam menyerang dua
+sasaran. Ikuti akibatnya bila Putih mengabaikan atau menjawab ancaman. } 9.Qh4
+dxc4 10.dxc4 { Menteri sudah tiba di h4, tetapi pion d5 mengambil gajah c4.
+Pion d3 memang dapat mengambil kembali. Hitung materi sesudahnya. Untuk
+melanjutkan serangan, Putih kini kekurangan satu gajah. } *
+
+[Event "Perbandingan 5 - Pusat mendahului serangan"]
+[Site "Halaman 213"]
+[Date "????.??.??"]
+[Round "5.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nc3 Nc6 3.f4 g6 4.Nf3 Bg7 5.Bc4 e6 6.O-O Nge7 7.d3 O-O 8.Qe1 d5 {
+Putih ingin mendorong menteri ke h4. Langkah terakhir Hitam menyerang dua
+sasaran. Ikuti akibatnya bila Putih mengabaikan atau menjawab ancaman. }
+9.exd5 exd5 10.Bb3 { Pion e4 ditukar dengan pion d5, lalu gajah kembali ke b3
+karena pion e6 yang baru tiba di d5 juga menyerangnya. Gajah bertahan dan
+Putih punya kesempatan mencari rencana baru. } *
+
+[Event "Perbandingan 6 - Keuntungan satu tempo"]
+[Site "Halaman 214"]
+[Date "????.??.??"]
+[Round "6.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 g6 5.Nc3 Bg7 6.Be3 Nf6 { Persiapan rokade
+panjang pada Naga biasa terasa akrab. Di sini pion d7 belum bergerak. Uji
+apakah rencana Putih cukup memperhitungkan ...d5. } 7.f3 O-O 8.Qd2 d5 9.exd5
+Nxd5 10.Nxc6 bxc6 { Dari d7 pion tiba di d5 dalam satu langkah. Setelah
+pertukaran, kedua kuda memakai pusat dan pion b mengambil di c6. Putih belum
+rokade dan kini harus menjaga jalur menuju rajanya. } *
+
+[Event "Perbandingan 6 - Keuntungan satu tempo"]
+[Site "Halaman 214"]
+[Date "????.??.??"]
+[Round "6.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 g6 5.Nc3 Bg7 6.Be3 Nf6 { Persiapan rokade
+panjang pada Naga biasa terasa akrab. Di sini pion d7 belum bergerak. Uji
+apakah rencana Putih cukup memperhitungkan ...d5. } 7.Bc4 O-O 8.Bb3 d6 9.f3 {
+Bc4 mengawasi d5. Bb3 mempertahankan diagonal sambil keluar dari jangkauan
+pion yang mungkin tiba di d5. Dalam contoh ini Hitam memilih ...d6 dan Putih
+baru memainkan f3. } *
+
+[Event "Perbandingan 7 - Menahan pion c4"]
+[Site "Halaman 215"]
+[Date "????.??.??"]
+[Round "7.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 d5 2.c4 dxc4 3.e3 { Hitam memegang satu pion ekstra. Periksa diagonal
+f3–a8 sebelum mendorong pion b dan c untuk menjaga materi itu. } 3...b5 4.a4
+c6 5.axb5 cxb5 6.Qf3 Nc6 7.Qxc6+ Bd7 { Pion b7 dan c6 telah pergi. Qf3
+menyerang benteng a8. Kuda b8 dapat menghalangi di c6 tetapi kemudian jatuh
+dengan skak. ...Bd7 mengusir menteri tanpa memulihkan kuda itu. } *
+
+[Event "Perbandingan 7 - Menahan pion c4"]
+[Site "Halaman 215"]
+[Date "????.??.??"]
+[Round "7.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 d5 2.c4 dxc4 3.e3 { Hitam memegang satu pion ekstra. Periksa diagonal
+f3–a8 sebelum mendorong pion b dan c untuk menjaga materi itu. } 3...Nf6
+4.Bxc4 e6 5.Nf3 c5 6.O-O { Hitam mengizinkan gajah mengambil di c4 dan sebagai
+gantinya menyiapkan ...c5. Pion b7 menutup diagonal ke a8. Tekanan sekarang
+berada di d4. } *
+
+[Event "Perbandingan 8 - Siapa yang mengambil di c3?"]
+[Site "Halaman 216"]
+[Date "????.??.??"]
+[Round "8.1"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 { Putih bisa memaksa pertukaran sekarang atau
+memindahkan menteri dulu. Keduanya menyisakan dua gajah dan satu kuda bagi
+Putih. Bandingkan posisi pion b2. } 4.a3 Bxc3+ 5.bxc3 c5 6.f3 d5 { Pion b2
+berubah fungsi menjadi penjaga d4. Pion c4 tepat di depannya sehingga pion c3
+belum dapat maju. Pion c4 dapat ditukar di d5 untuk menghilangkan rangkap itu.
+} *
+
+[Event "Perbandingan 8 - Siapa yang mengambil di c3?"]
+[Site "Halaman 216"]
+[Date "????.??.??"]
+[Round "8.2"]
+[White "Putih"]
+[Black "Hitam"]
+[Result "*"]
+
+1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 { Putih bisa memaksa pertukaran sekarang atau
+memindahkan menteri dulu. Keduanya menyisakan dua gajah dan satu kuda bagi
+Putih. Bandingkan posisi pion b2. } 4.Qc2 O-O 5.a3 Bxc3+ 6.Qxc3 b6 { Pion b2
+tetap tinggal. Menteri c3 menjaga c4 dan mengawasi e5, tetapi perlu
+memperhitungkan gajah yang kelak datang ke b7. Hitam sudah sempat rokade. } *
+
